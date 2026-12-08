@@ -122,7 +122,7 @@ static void run_ui_once(void)
 int main(int argc,char **argv)
 {
     AppUiFeedback feedback;JobGuard snapshot;uint8_t command;uint32_t id;
-    const char *mode=argc>1 ? argv[1] : "normal";
+    const char *volatile mode=argc>1 ? argv[1] : "normal";
     if (!strcmp(mode,"tick_wrap")) {tick=0xFFFFFFF0U;}
     fail_panel=!strcmp(mode,"auto_init_fail");no_touch=!strcmp(mode,"no_touch");
     if (!setjmp(start_jump)) {App_RuntimeStart();}

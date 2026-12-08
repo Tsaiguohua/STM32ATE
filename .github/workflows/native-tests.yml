@@ -7,7 +7,7 @@ permissions:
   contents: read
 jobs:
   native:
-    runs-on: ubuntu-latest
+    runs-on: windows-2025
     timeout-minutes: 20
     strategy:
       fail-fast: false
@@ -19,4 +19,11 @@ jobs:
         with:
           python-version: '3.11'
       - name: Compile and run actual C code against native models
-        run: python tools/test-report-list-133.py ${{ matrix.suite }}
+        shell: pwsh
+        run: |
+          $env:CC = (Get-Command gcc -ErrorAction Stop).Source
+          & $env:CC --version
+          python tools/verify-package.py
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          python tools/test-report-list-133.py ${{ matrix.suite }}
+          exit $LASTEXITCODE

@@ -47,7 +47,7 @@ A上电自动初始化显示/触摸；B串口应为TARGET_B0.6.0并有持续心�
 
 ## 软件回归
 
-Python3.11+与GCC，`CC`可指定编译器完整路径；未设置时从PATH寻找gcc。Windows示例：
+Python3.11+与MinGW-w64 GCC，`CC`可指定编译器完整路径；未设置时从PATH寻找gcc。当前验收平台是Windows/MinGW的LLP64数据模型，本次本机GCC为14.2.0，CI采用Windows2025镜像的GCC。Ubuntu等LP64环境还存在格式化宽度等适配工作，未纳入当前测试通过范围。Windows示例：
 
 ```powershell
 $env:CC = 'C:/mingw64/bin/gcc.exe'

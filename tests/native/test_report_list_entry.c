@@ -80,7 +80,7 @@ static void send_byte(uint8_t byte) {g_byte=byte;g_has_byte=1U;App_BaselinePoll(
 
 int main(int argc,char **argv)
 {
-    const char *mode=argc>1 ? argv[1] : "normal";
+    const char *volatile mode=argc>1 ? argv[1] : "normal";
     if (!strcmp(mode,"tick_wrap")) {g_tick=0xFFFFFF00U;}
     App_BaselineInit(0x14000000U);
     assert(g_inits==1U && !g_reads && !g_bad);
