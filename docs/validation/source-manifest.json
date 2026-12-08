@@ -1,0 +1,3530 @@
+{
+  "note": "Original verified firmware sources; public docs/tools/project packaging are separate. Paths are repository-relative.",
+  "files": [
+    {
+      "path": "Core/Inc/ate_config.h",
+      "sha256": "b4d38e223552310a1e2f08d04f59872dfaf9bad5148e521154007a1953c20cd6",
+      "bytes": 2335
+    },
+    {
+      "path": "Core/Inc/FreeRTOSConfig.h",
+      "sha256": "940a17440b66de8c6f39fb55befae7015437c92affc3d24da6a4ba71a72974e3",
+      "bytes": 1683
+    },
+    {
+      "path": "Core/Inc/main.h",
+      "sha256": "7c40655b56c196657464b8c9777281bc73628d4c2b5bc479fc87917abd4dd4b7",
+      "bytes": 98
+    },
+    {
+      "path": "Core/Inc/stm32f4xx_hal_conf.h",
+      "sha256": "5b4e0ca1f30174a1a49496894df30791bda960ef8260eb05641121abe4f3ca30",
+      "bytes": 1745
+    },
+    {
+      "path": "Core/Inc/stm32f4xx_it.h",
+      "sha256": "8f0323d55cff791fde9254777d33920f5894106f55d325bf0ffbfa688974b47e",
+      "bytes": 337
+    },
+    {
+      "path": "Core/Src/main.c",
+      "sha256": "9eb408a7e8b1136fb335ed7493f8b3dd9d59caf6a52e0a8b0e2a894fe781c0db",
+      "bytes": 1798
+    },
+    {
+      "path": "Core/Src/stm32f4xx_it.c",
+      "sha256": "02e675209b004e296bfd79feab0518dd8ece1602560b53e9a34e5e1ef61c3ed7",
+      "bytes": 1221
+    },
+    {
+      "path": "App/Inc/app_auto_panel_const64_profile.h",
+      "sha256": "2904072bc80d9938f727cfed7369b4a1e0d600c8239042320e124112b020cdc9",
+      "bytes": 1020
+    },
+    {
+      "path": "App/Inc/app_baseline.h",
+      "sha256": "aef7af9e6e7ffe2fa0fb4305e207016088d0131bcbf239bf2a9ac4ae24d94c31",
+      "bytes": 150
+    },
+    {
+      "path": "App/Inc/app_big_help_const64_profile.h",
+      "sha256": "e33736429b09d6e4365832bf996a13a12e987afe3c987340de2f246cbfe76503",
+      "bytes": 416
+    },
+    {
+      "path": "App/Inc/app_catalog_const64_profile.h",
+      "sha256": "7013a9a9498ae55aec137979f0587ac83247be8a5e37341d98cc281ebb81c372",
+      "bytes": 553
+    },
+    {
+      "path": "App/Inc/app_checks.h",
+      "sha256": "6e98f6a310bc3325da35f6838e479dec2f8ad8cd521afa9c2af66ac4b96e9273",
+      "bytes": 492
+    },
+    {
+      "path": "App/Inc/app_checks_const64_profile.h",
+      "sha256": "37c6663630e62021388277256aad69fe6a4cfbe6f48197c8d4be0a056cfc5e24",
+      "bytes": 539
+    },
+    {
+      "path": "App/Inc/app_checks_ui_const64_profile.h",
+      "sha256": "af561c3c68fafb53b0718a5cada61728e7f7be231a478f0a7e9cc5354741cce0",
+      "bytes": 430
+    },
+    {
+      "path": "App/Inc/app_deploy.h",
+      "sha256": "a35900975bd341e0ebe2a854e69fe7d6b3fb67d7dd25d8b2002b62ac2cf0121b",
+      "bytes": 1163
+    },
+    {
+      "path": "App/Inc/app_deploy_const64_profile.h",
+      "sha256": "8991f394aef93b2fd4ae39090d0d65b5289e7f8065a5d2022a173cbfc5f8b779",
+      "bytes": 997
+    },
+    {
+      "path": "App/Inc/app_eeprom_test.h",
+      "sha256": "c43ce5b971384134b9cf5a21ad3887f6f6bda5ac083dd630c899dec3cbda87ac",
+      "bytes": 839
+    },
+    {
+      "path": "App/Inc/app_file_transfer.h",
+      "sha256": "e9458a642b422b47cf8c88484a51b02056d6bf5985655bd1238016b5ab141aac",
+      "bytes": 382
+    },
+    {
+      "path": "App/Inc/app_flash_backup.h",
+      "sha256": "d199cb09a0899e6aed55c217d80aa327516873f69413bc23371839a504d46ccc",
+      "bytes": 773
+    },
+    {
+      "path": "App/Inc/app_flash_cycle.h",
+      "sha256": "8b7f28541bf265c7f5397769fbf31d11e264e4d85f6d2ba228d26156e9a81d35",
+      "bytes": 1206
+    },
+    {
+      "path": "App/Inc/app_guide_const64_profile.h",
+      "sha256": "b16ce46ec1a3fe1c525ed9f5f5c14fbe6da896379a37002dd2d23f0cd57dcec8",
+      "bytes": 391
+    },
+    {
+      "path": "App/Inc/app_host_progress.h",
+      "sha256": "6217577acac0f122ae98ce84c4616addba33edfb45abfcad60528495154596c6",
+      "bytes": 270
+    },
+    {
+      "path": "App/Inc/app_host_runtime.h",
+      "sha256": "49e3d6786165c303d7fa41265717994f81b114cac8c129bdf490cbea786b08d4",
+      "bytes": 734
+    },
+    {
+      "path": "App/Inc/app_image_verify.h",
+      "sha256": "a8f6f7b020caba0508ee23dc880a23606c1dd5f22396c958b61b2cc186868454",
+      "bytes": 785
+    },
+    {
+      "path": "App/Inc/app_panel.h",
+      "sha256": "331edc894693927b6b08bc9912d15fbc5eb53ce4e933518dae375198935e2014",
+      "bytes": 301
+    },
+    {
+      "path": "App/Inc/app_panel_const64_profile.h",
+      "sha256": "681387d58f11d8b274e051dc36b597675d6169577cf0ecc00db91924857be51b",
+      "bytes": 900
+    },
+    {
+      "path": "App/Inc/app_report.h",
+      "sha256": "666a8f36e34cb07f1bfd9f99f10bd51feafa2e4d97ca99395f60112a5c684441",
+      "bytes": 554
+    },
+    {
+      "path": "App/Inc/app_report_const64_profile.h",
+      "sha256": "4493baaf6d33c9ca75ca94e2030be89f270ced85f8210fdba218969e320ff500",
+      "bytes": 534
+    },
+    {
+      "path": "App/Inc/app_report_list.h",
+      "sha256": "27df71dc3a02daa3f5ecc969145440f4d32e87b51b5c5db1dee908903b75facd",
+      "bytes": 708
+    },
+    {
+      "path": "App/Inc/app_report_list_const64_profile.h",
+      "sha256": "c214b7e4fda3da669e90a509b0e948e5235b8c931e376e162369e5d1932fea37",
+      "bytes": 549
+    },
+    {
+      "path": "App/Inc/app_report_read.h",
+      "sha256": "60347184e2749cf6a8972ec85611f73cef25dc0dedab0eb255ff32cbc58f8c33",
+      "bytes": 500
+    },
+    {
+      "path": "App/Inc/app_report_save_ui.h",
+      "sha256": "6cffe1f77a4d0bb8343c0f24c13a02cba616e6185c541700df4e52a3c07cf209",
+      "bytes": 244
+    },
+    {
+      "path": "App/Inc/app_report_save_ui_const64_profile.h",
+      "sha256": "8e8b0113ae474cde8b152354a23e8b0be509d97521c029d7920407ca72364889",
+      "bytes": 591
+    },
+    {
+      "path": "App/Inc/app_report_tools_ui_const64_profile.h",
+      "sha256": "2dd17ec0fcae1a89af5bd7c103221ff025576153e4acdb2c4c31e9844e29b1c9",
+      "bytes": 588
+    },
+    {
+      "path": "App/Inc/app_report_view_const64_profile.h",
+      "sha256": "694619189fb408de941669694ca000a2b9189e71b71ac331e41728333410d21a",
+      "bytes": 568
+    },
+    {
+      "path": "App/Inc/app_rtos_const64_profile.h",
+      "sha256": "d43fe0f63ebe49fcb31553546bf4436b764998e59e095cc79cf73caa299cc388",
+      "bytes": 800
+    },
+    {
+      "path": "App/Inc/app_selected_const64_profile.h",
+      "sha256": "85a6b7a876f1ea9c50d109e20e82140c9c0f483f27102fc8ce6bf08bc23e9cbf",
+      "bytes": 1432
+    },
+    {
+      "path": "App/Inc/app_status_const64_profile.h",
+      "sha256": "9385f8b30324c9653af5f21adb5ad6fafacabf0ea4ba5be023acc1d9bb8710e6",
+      "bytes": 1325
+    },
+    {
+      "path": "App/Inc/app_swd_target.h",
+      "sha256": "b364e24de63db36a801434a67c1110b741c72a7f63a1a2ba7c3889cf78cbd05c",
+      "bytes": 117
+    },
+    {
+      "path": "App/Inc/app_swd_test.h",
+      "sha256": "8d2c6c60c7be09a9cb533c369836662bf7889900cb0fb2ebe650bdff8fa7c9a8",
+      "bytes": 1552
+    },
+    {
+      "path": "App/Inc/app_tf_catalog.h",
+      "sha256": "d19a6e958d0aa0abc7d2ecf29713f96e58e21cb458d9d665ca72c99db02073a6",
+      "bytes": 1035
+    },
+    {
+      "path": "App/Inc/app_tf_const64_profile.h",
+      "sha256": "7086b06549a16f081b5ddc7a1a1566becbc74b3cff715493d44db84058981aaa",
+      "bytes": 886
+    },
+    {
+      "path": "App/Inc/app_tf_prepare.h",
+      "sha256": "2d2efc0e8848d66bcb2dcc051533ab2be848bd21ca3a177619848cab8f2d4e9d",
+      "bytes": 178
+    },
+    {
+      "path": "App/Inc/app_tf_verify.h",
+      "sha256": "56d8f409d783115c8a243e603cffd3dbded32d0efe5c0cb86387b40d16c2b2ee",
+      "bytes": 284
+    },
+    {
+      "path": "App/Inc/app_ui_deploy_const64_profile.h",
+      "sha256": "91dee9ec07301ecd1439bbc079affa9fe71f69fbab6cab3312867bb7508dcdb1",
+      "bytes": 1018
+    },
+    {
+      "path": "App/Inc/ate_swd_contract.h",
+      "sha256": "9061f10db456177e02b0f490c525fb3a5c259ec1fca101119b4344ac376bea32",
+      "bytes": 553
+    },
+    {
+      "path": "App/Inc/ate_target_identity.h",
+      "sha256": "8ca963f32a1f1e96cd6335091397b3391d4f82e7767932cc52668abb735c2153",
+      "bytes": 542
+    },
+    {
+      "path": "App/Inc/ate_target_image.h",
+      "sha256": "8291fca0ebbbcb51d94f6002da157f2648f4e060d7ffd6f9a45a9efe482d0bb0",
+      "bytes": 466
+    },
+    {
+      "path": "App/Inc/ate_test_fixture.h",
+      "sha256": "e728f9f4ae3fbd7ed333a89925e5189e64cc0519516818ee1a205d433cf96ea7",
+      "bytes": 2173
+    },
+    {
+      "path": "App/Inc/deploy_algo_blob.h",
+      "sha256": "920a6f40523faaa1fded50b0b2da4e9295bf0d3e5713f99694610c6907bb6999",
+      "bytes": 1041
+    },
+    {
+      "path": "App/Inc/deploy_fixture.h",
+      "sha256": "917f32bc6cc02d12fb43622d46f8393ade483fbdf9c35d3fb5bd8e58c1caadcb",
+      "bytes": 533
+    },
+    {
+      "path": "App/Inc/deploy_image_blob.h",
+      "sha256": "8583fe19c2fcef896af6c9f30ea8009e8e00f8afe28ac691a19e25cb3bf7a380",
+      "bytes": 137357
+    },
+    {
+      "path": "App/Inc/flash_algo_blob.h",
+      "sha256": "de696a8538954b05f81f292e1c1c51985589e54d3e05953296f4e777d5ce18cf",
+      "bytes": 934
+    },
+    {
+      "path": "App/Inc/flash_fixture.h",
+      "sha256": "325979bd8b3776a32aead48dcdc0d98a10380210129b4d11e8c78baede16b8de",
+      "bytes": 1135
+    },
+    {
+      "path": "App/Inc/flash_init_reference.h",
+      "sha256": "3b53e27c74bc234a2241fcada122e6b96994e35809eb9668d6e315187282a942",
+      "bytes": 103903
+    },
+    {
+      "path": "App/Inc/ram_probe_blob.h",
+      "sha256": "f0b4842d9db316614b6757ea11e40f9f975abcdec2fdc7879c52c434929629a4",
+      "bytes": 376
+    },
+    {
+      "path": "App/Src/app_baseline.c",
+      "sha256": "6fe8aac2d8ab4692c0575f5825c4ea7fb46598dde45db1f544b7ca25350d2555",
+      "bytes": 19126
+    },
+    {
+      "path": "App/Src/app_baseline_auto_panel_const64.c",
+      "sha256": "45e44e78f262764a46bb166e7a65a64047aa5603921d57fff95081ee080cfbe3",
+      "bytes": 18806
+    },
+    {
+      "path": "App/Src/app_baseline_big_help_const64.c",
+      "sha256": "8bc3898e872af447f4510afecf57a8060d338a1b218ef9ce9ed9e4fdea872167",
+      "bytes": 18789
+    },
+    {
+      "path": "App/Src/app_baseline_catalog_const64.c",
+      "sha256": "b8649b89e9f49135f29f84e6c6e495ed768e6a2f397fa2426a031ce1c9f341cc",
+      "bytes": 18923
+    },
+    {
+      "path": "App/Src/app_baseline_checks_const64.c",
+      "sha256": "53ad7bfcf20aa725cecc34392a78f1f81b9934026743115f5c6d0ba33c554575",
+      "bytes": 19055
+    },
+    {
+      "path": "App/Src/app_baseline_checks_ui_const64.c",
+      "sha256": "40f5f83fcac4fe504d6c02d6ab06fffebfd8cad44d03d1ecbfef699c629f9aed",
+      "bytes": 19073
+    },
+    {
+      "path": "App/Src/app_baseline_deploy_const64.c",
+      "sha256": "aa8e272554c42a61415b62f101311829b323c03c5dd2efe9fe340963190d0265",
+      "bytes": 18774
+    },
+    {
+      "path": "App/Src/app_baseline_guide_const64.c",
+      "sha256": "5c3b4b4857d72eefd7a2706c382fbc4b6dc366439e9cf70fec2670fc7fccf21f",
+      "bytes": 18771
+    },
+    {
+      "path": "App/Src/app_baseline_panel_const64.c",
+      "sha256": "ca6114176c8bf14f02c3e02f44317bb8e8a67f91321691051b2fae3fdb1e6a0b",
+      "bytes": 19388
+    },
+    {
+      "path": "App/Src/app_baseline_report_const64.c",
+      "sha256": "0058805781a830fe8bb424ab35c860c2f4b69217a105b32e4824b5b8506d69f0",
+      "bytes": 19103
+    },
+    {
+      "path": "App/Src/app_baseline_report_list_const64.c",
+      "sha256": "acef2ea139cfced60a2a3153301058395c307421462c79308fb158861957bca3",
+      "bytes": 19431
+    },
+    {
+      "path": "App/Src/app_baseline_report_save_ui_const64.c",
+      "sha256": "c9eea40f1562b48ee221de36f2b140d9011cee709787aaaf282606fb77022577",
+      "bytes": 19306
+    },
+    {
+      "path": "App/Src/app_baseline_report_tools_ui_const64.c",
+      "sha256": "7f3be3f4dfea5d1ed68ff1954aeb78bc27b3d6cdf7b3d46b2ba1c7733ec86c6b",
+      "bytes": 19313
+    },
+    {
+      "path": "App/Src/app_baseline_report_view_const64.c",
+      "sha256": "2d8c64a8e0edb1b316c928bfe17390d0bb49fa26012551f88edabd725ca39b19",
+      "bytes": 19286
+    },
+    {
+      "path": "App/Src/app_baseline_rtos_const64.c",
+      "sha256": "104071d1a0940cfa415b28b5e884f41d00840a94a52da5ecbeed2023382359a3",
+      "bytes": 19349
+    },
+    {
+      "path": "App/Src/app_baseline_selected_const64.c",
+      "sha256": "d0371dac1033bc01090fd5b5640f7cfe20194349be3f806fe047ee1342442893",
+      "bytes": 18937
+    },
+    {
+      "path": "App/Src/app_baseline_status_const64.c",
+      "sha256": "19be249481f00a7d83e705435e0c16a98452627d1ef61a471d51a5385bcf653a",
+      "bytes": 18777
+    },
+    {
+      "path": "App/Src/app_baseline_tf_const64.c",
+      "sha256": "394659f35dd6d6739fdc9459742a13d188dd532abd5e5c016eea1c427ea35efa",
+      "bytes": 19399
+    },
+    {
+      "path": "App/Src/app_baseline_ui_deploy_const64.c",
+      "sha256": "3159aefa57f220726b4587f3b8a4aebf2e6963a1728932b1a1c828c9647c14dd",
+      "bytes": 18790
+    },
+    {
+      "path": "App/Src/app_checks.c",
+      "sha256": "7cc1486a1f86ca526fbd90c3bdb9957e8422856cb1e59deb4f8223b0a28df3d9",
+      "bytes": 5805
+    },
+    {
+      "path": "App/Src/app_deploy.c",
+      "sha256": "907ebad998d212519f023abe817ac428213b5345289c489d73d88ec6d7697557",
+      "bytes": 23633
+    },
+    {
+      "path": "App/Src/app_eeprom_test.c",
+      "sha256": "6a090480ec4ac7d2d2cc49d78c0ff1b1454d9500081bd9ff11de541b5030c47d",
+      "bytes": 10123
+    },
+    {
+      "path": "App/Src/app_file_transfer.c",
+      "sha256": "5505f243c1891afda782031bacef026f27b533c518fa8d1c7d9311c8a69a8bf2",
+      "bytes": 6956
+    },
+    {
+      "path": "App/Src/app_flash_backup.c",
+      "sha256": "ca21df766bc27d2c56911a9a88fd04695cccf62584b4dfad08dea3e2bc925e1d",
+      "bytes": 9044
+    },
+    {
+      "path": "App/Src/app_flash_cycle.c",
+      "sha256": "f6dcc417a20b1527524d6c94d385ff24e93b1426d269822f5719d0f2bcdd8a41",
+      "bytes": 15973
+    },
+    {
+      "path": "App/Src/app_host_runtime.c",
+      "sha256": "6a447afedee05f224f28967528a4243d51b39e964a8e3eba96c5edca7359f13d",
+      "bytes": 8413
+    },
+    {
+      "path": "App/Src/app_host_runtime_auto_panel_const64.c",
+      "sha256": "bce38204e62e5725fa88ab6ce4c8829b408beeee5fcf0482b9d5390c80dee80d",
+      "bytes": 9763
+    },
+    {
+      "path": "App/Src/app_host_runtime_catalog_const64.c",
+      "sha256": "59144adf7221fbffa7d8fbcd7e590b3c4f98e9820531c58034f11afd73c62869",
+      "bytes": 11484
+    },
+    {
+      "path": "App/Src/app_host_runtime_checks_const64.c",
+      "sha256": "d466e944d577890fb1252c023bc1e22ee6feddee2989bbf1b5999343c5ad9084",
+      "bytes": 13687
+    },
+    {
+      "path": "App/Src/app_host_runtime_const64.c",
+      "sha256": "f0d46aa08f7a3d33ad898998a75a81babc14ff860ad127ada42d38071aa803d7",
+      "bytes": 8521
+    },
+    {
+      "path": "App/Src/app_host_runtime_deploy_const64.c",
+      "sha256": "c7b8c002f963d0988ed0db14db01a2af666c77d0bd07a1ebe14e66b4f2033848",
+      "bytes": 9655
+    },
+    {
+      "path": "App/Src/app_host_runtime_panel_const64.c",
+      "sha256": "a7a7e5193ddc73242a9905234327a48be26abe6cb94f8f38574dcaa3b8180b34",
+      "bytes": 9323
+    },
+    {
+      "path": "App/Src/app_host_runtime_report_const64.c",
+      "sha256": "2c7cef4d07389ff9f6721b495c4d9089edf9fe2a8feb14cb1d064cb687fbdcb6",
+      "bytes": 13855
+    },
+    {
+      "path": "App/Src/app_host_runtime_report_list_const64.c",
+      "sha256": "0baf78c9c204e97c8734269059e37e69c58b0bbaaddc2e54558196e11d6d4c78",
+      "bytes": 16650
+    },
+    {
+      "path": "App/Src/app_host_runtime_report_save_ui_const64.c",
+      "sha256": "5f6aeeac9c0b8b3222e8bbfff37956e1657196e79d742b3e2e3f5c39867433f3",
+      "bytes": 14883
+    },
+    {
+      "path": "App/Src/app_host_runtime_report_tools_ui_const64.c",
+      "sha256": "49258e12b0ed7e1d4553273a004401511b0620d6c6730990496023a79dafda4f",
+      "bytes": 14086
+    },
+    {
+      "path": "App/Src/app_host_runtime_report_view_const64.c",
+      "sha256": "2389582cf8039ef8cc218b6c3dcf9bc053cc945ce1b15c208ff71f661fa5ad08",
+      "bytes": 14055
+    },
+    {
+      "path": "App/Src/app_host_runtime_selected_const64.c",
+      "sha256": "1b9bff24c5695c9cc4f0e444840614104c5e6f3860b52df995d237cfddcba5d9",
+      "bytes": 13471
+    },
+    {
+      "path": "App/Src/app_host_runtime_status_const64.c",
+      "sha256": "6cbe86cb4c515e86b0ae24805e1579a8219f60721707bd6fbfa0a2d1a116890b",
+      "bytes": 11342
+    },
+    {
+      "path": "App/Src/app_host_runtime_tf_const64.c",
+      "sha256": "deada503f8838dc75a6b3e60169fba882de4612a928f57dc4565abaa3cff7449",
+      "bytes": 9338
+    },
+    {
+      "path": "App/Src/app_host_runtime_ui_deploy_const64.c",
+      "sha256": "b305c48914473dbf65933c5004003c3d3f58a6f3da6510d02c28b8a20fc7a3bb",
+      "bytes": 9682
+    },
+    {
+      "path": "App/Src/app_image_verify.c",
+      "sha256": "8ca33c45f7eeb6d2e8b39d53300611577d982c78efef8212506d801b0a865ee8",
+      "bytes": 11587
+    },
+    {
+      "path": "App/Src/app_longread_const64.c",
+      "sha256": "2e98f5c0bc95b1a9d0a7802b695e524d9e6cfa7f03ab4a773542f74b0368dfcf",
+      "bytes": 4395
+    },
+    {
+      "path": "App/Src/app_longread_control.c",
+      "sha256": "f94556189febb6baed1bfe9cf70e42a8dddd0ad2f54187f0eb2647bc41a43bc5",
+      "bytes": 4203
+    },
+    {
+      "path": "App/Src/app_panel.c",
+      "sha256": "7228b3f2edd525a2e2a76038b8a4fbdc5a09f4dc6648a0631342fd792c94af5d",
+      "bytes": 12140
+    },
+    {
+      "path": "App/Src/app_panel_auto_const64.c",
+      "sha256": "e59fe8e6d2250643a8328ad202c08119150d499fafec37f484e88d2a0ad36eab",
+      "bytes": 10781
+    },
+    {
+      "path": "App/Src/app_panel_big_help_const64.c",
+      "sha256": "a592e79288d3fd4c3a93b2b43d65122454af4ce8f83c65cca230d4bef364488c",
+      "bytes": 17294
+    },
+    {
+      "path": "App/Src/app_panel_catalog_const64.c",
+      "sha256": "7208e06bcce1af8e0081b768d589cd2ab252ef2c500d63cd2d2d35a20c7ca88e",
+      "bytes": 24972
+    },
+    {
+      "path": "App/Src/app_panel_checks_const64.c",
+      "sha256": "07490127017c9eb5432116cf1840c71b87bddbddffc9a8dffeee385b22ebec3b",
+      "bytes": 26816
+    },
+    {
+      "path": "App/Src/app_panel_checks_ui_const64.c",
+      "sha256": "d107063c6f4c18492c2fbba8d730f7d3e41c7ab361480ee278ce78073a179561",
+      "bytes": 27080
+    },
+    {
+      "path": "App/Src/app_panel_const64.c",
+      "sha256": "c3613040ae69e859dc4bd83cc0bada4159215b090b5dcb9f230891b0b5dbda45",
+      "bytes": 7691
+    },
+    {
+      "path": "App/Src/app_panel_deploy_const64.c",
+      "sha256": "616590a51abe39b622fbc50e9e4f4c5dd83f08c78c2aa62486271ad6da453ade",
+      "bytes": 8189
+    },
+    {
+      "path": "App/Src/app_panel_guide_const64.c",
+      "sha256": "e526f69427c524927b722f0c71a9dcf111b268f9fc30ab7557dd16ca8d9d28cb",
+      "bytes": 17359
+    },
+    {
+      "path": "App/Src/app_panel_report_const64.c",
+      "sha256": "271c5cc39bc15619bec4ab7537889ccfef7042abcc2e150c35e8d21d4822b6da",
+      "bytes": 27249
+    },
+    {
+      "path": "App/Src/app_panel_report_list_const64.c",
+      "sha256": "6cd37caf4f4d9728cbaf0ef62e6b41919e5a00f0afba89bc47fea2d089e5a00d",
+      "bytes": 43353
+    },
+    {
+      "path": "App/Src/app_panel_report_save_ui_const64.c",
+      "sha256": "34c8c89117219899669697066fa4bb397e78c3b895045d1531e84031afc544e6",
+      "bytes": 38101
+    },
+    {
+      "path": "App/Src/app_panel_report_tools_ui_const64.c",
+      "sha256": "83d53a951508483e1f025b4a016447319ed8ac2a4e55fbdaf013a2590f43f96f",
+      "bytes": 32829
+    },
+    {
+      "path": "App/Src/app_panel_report_view_const64.c",
+      "sha256": "c888176fd51f6d6ca8982ec52d480ee8a7413f155d77d5e9b8e1f1c88d58a1ba",
+      "bytes": 27976
+    },
+    {
+      "path": "App/Src/app_panel_selected_const64.c",
+      "sha256": "f0e25f35761c467e26259382ce29e509e07f1b61964569a9bcca41d76b59eafc",
+      "bytes": 26651
+    },
+    {
+      "path": "App/Src/app_panel_status_const64.c",
+      "sha256": "01602d449f01db54b73a9dc1d28808c1a6befd5a4c019a539fc3d723743e1066",
+      "bytes": 12905
+    },
+    {
+      "path": "App/Src/app_panel_tf_const64.c",
+      "sha256": "8c8cfe6da515c2a9f878b55f3a2836858865092f79b854f1ad6e24cb6c5df543",
+      "bytes": 7956
+    },
+    {
+      "path": "App/Src/app_panel_ui_deploy_const64.c",
+      "sha256": "99173388845355102d2bd24ba251fcf81a42b643f5bb2170ae0752ca2fbc866d",
+      "bytes": 10779
+    },
+    {
+      "path": "App/Src/app_report.c",
+      "sha256": "e72d792578e73cf997a36fd14de365b77ca8776ac4002869d1fc97897269f9a5",
+      "bytes": 11070
+    },
+    {
+      "path": "App/Src/app_report_list_read.c",
+      "sha256": "df685bfb55c784121e59f79a714ea4a58f93e91c011e465a5bfda4f5139f7019",
+      "bytes": 15677
+    },
+    {
+      "path": "App/Src/app_report_list_save.c",
+      "sha256": "86f57f60db847a1002d9578e8c5b8bb84bf0fb0a1e19b48ec44c88e838ad58b1",
+      "bytes": 11080
+    },
+    {
+      "path": "App/Src/app_report_read.c",
+      "sha256": "9d2218acaf333260d4b38fb009c44c4e4cb54815abddd1e9dd69abe930b0618b",
+      "bytes": 10857
+    },
+    {
+      "path": "App/Src/app_report_save_ui_save.c",
+      "sha256": "decedf36ed5a87256d6a1f313c64ec54316470cb4bbcf7e194de9af181e2ba64",
+      "bytes": 11086
+    },
+    {
+      "path": "App/Src/app_report_tools_ui_save.c",
+      "sha256": "b085dd052cf70f4a24d481cbc71ff5e5f641fd2a0f840f6f0f6df200989fffd1",
+      "bytes": 11088
+    },
+    {
+      "path": "App/Src/app_report_view_save.c",
+      "sha256": "0ecbcbb37c323d10e1133e05775bcb79a1b5e3ef62ae759950971906ea3d54e9",
+      "bytes": 11080
+    },
+    {
+      "path": "App/Src/app_swd_target.c",
+      "sha256": "0898e5704f7d0972289ec724125cf0be65cdba0755a577fc2da4e5bb130952d1",
+      "bytes": 1168
+    },
+    {
+      "path": "App/Src/app_swd_test.c",
+      "sha256": "53fe258b61af475649ab19a691f5fc0a04ed915f102cf690ec928391e4106f21",
+      "bytes": 27329
+    },
+    {
+      "path": "App/Src/app_tf_catalog.c",
+      "sha256": "3c4ba8e9d9ca0047cf18b186fbb15092d2195ff0cd342ca9a767fc3ed09cd294",
+      "bytes": 7737
+    },
+    {
+      "path": "App/Src/app_tf_prepare.c",
+      "sha256": "458f0afcd2ea87449170a0e239d0247e9082c8558b69dbff16facd05f7b05584",
+      "bytes": 8445
+    },
+    {
+      "path": "App/Src/app_tf_verify.c",
+      "sha256": "b84aacaa4ccc63c24a89803491b94d951217ea95a2f7c710b88008fdac2eb0c2",
+      "bytes": 7422
+    },
+    {
+      "path": "App/Src/app_tf_verify_selected_const64.c",
+      "sha256": "a89e6bf1f6f589d47960998fdc897b2bc7c7752a9cb384a5cecd3a617f48488a",
+      "bytes": 8436
+    },
+    {
+      "path": "App/Src/app_tf_verify_status_const64.c",
+      "sha256": "951a91aadf0ee7d711e0bda68dda4285a888e4f74947794e0d6e3f80c115eba1",
+      "bytes": 7701
+    },
+    {
+      "path": "BSP/Inc/bsp_board.h",
+      "sha256": "3ed5486fa07e62375282a0fe14c947ca5671e88427d6a9a7119cb74cb5bd54e7",
+      "bytes": 888
+    },
+    {
+      "path": "BSP/Inc/bsp_eeprom.h",
+      "sha256": "c5478b015aa301cb6b17a563adeb31bc4e71b7e44130f0138d33b0f4989732f6",
+      "bytes": 759
+    },
+    {
+      "path": "BSP/Inc/bsp_flash.h",
+      "sha256": "09b2f0b7fc401523b0396a87e484bea9b8635b6d251ec4d147725ae5ec85fc8e",
+      "bytes": 442
+    },
+    {
+      "path": "BSP/Inc/bsp_panel.h",
+      "sha256": "9e5a40d5a1d4080053cb7b05cd8d76359212cbb2c9631bb86020801576f140a2",
+      "bytes": 999
+    },
+    {
+      "path": "BSP/Inc/bsp_panel_pins.h",
+      "sha256": "cdb608368dab31a6bc3af74774e0906fefc687df41766ac8012912552079b0d9",
+      "bytes": 457
+    },
+    {
+      "path": "BSP/Inc/bsp_swd_port.h",
+      "sha256": "8aaf8c169a801b0a2ee057c4765a3cc8a52f883a9b0a3298823264c232dcdc9a",
+      "bytes": 615
+    },
+    {
+      "path": "BSP/Inc/bsp_tf.h",
+      "sha256": "ccbe08d6327aef40ae7acf00b0d6238860637018374646ede57b01f43bf870bf",
+      "bytes": 1431
+    },
+    {
+      "path": "BSP/Inc/bsp_touch.h",
+      "sha256": "ed8592f3f1144bfc788aaacdd9cdaf1cb39d484ba977de273a211c396ad54f92",
+      "bytes": 240
+    },
+    {
+      "path": "BSP/Inc/bsp_uart.h",
+      "sha256": "7247bde53798308817f443d3c977ad634ae433392e81cdacc25d55150a22b773",
+      "bytes": 705
+    },
+    {
+      "path": "BSP/Src/bsp_board.c",
+      "sha256": "91ac921d51be1c7d970b2368a3466bc65874a6827db0f54f5567821c66dc7603",
+      "bytes": 1306
+    },
+    {
+      "path": "BSP/Src/bsp_eeprom.c",
+      "sha256": "56732eb92e89506101626312c51d116405136d483cfeab350c78435b2e733ede",
+      "bytes": 4447
+    },
+    {
+      "path": "BSP/Src/bsp_flash.c",
+      "sha256": "4dcf702c55bb1c0516efdc03ec54ab9fcee4e7a7425c75f8cd9a94c3d107010b",
+      "bytes": 3035
+    },
+    {
+      "path": "BSP/Src/bsp_panel.c",
+      "sha256": "d2c6132d39b67e11f0158280b5c660d041704310fa4671fa4ff1fe5f3b2137de",
+      "bytes": 7856
+    },
+    {
+      "path": "BSP/Src/bsp_swd_port.c",
+      "sha256": "75d7875396a201231c9a38526660a64a05bc9f57f67642ddec8de04cb594eb1c",
+      "bytes": 3137
+    },
+    {
+      "path": "BSP/Src/bsp_swd_port_const64.c",
+      "sha256": "bacb2f1e40dc29035251f3ed38dc92df92591c58f0d7a19712bf82cb9b254bbe",
+      "bytes": 3319
+    },
+    {
+      "path": "BSP/Src/bsp_tf.c",
+      "sha256": "8ac0fb20c4d3c2105c2460a2f10f2debc758288d688de3701c4efdc872723135",
+      "bytes": 14358
+    },
+    {
+      "path": "BSP/Src/bsp_tf_diskio.c",
+      "sha256": "facd93521b1495f44e9a98cc0fad6806d2dcd31f2a7dd55715d6df39cda9beff",
+      "bytes": 1611
+    },
+    {
+      "path": "BSP/Src/bsp_touch.c",
+      "sha256": "6ccedcd64691317c17d14345d78b6d44f474fb4bfd4b9ef56085745eedac84d5",
+      "bytes": 3589
+    },
+    {
+      "path": "BSP/Src/bsp_uart.c",
+      "sha256": "39c1827df991bb33689815b1836eb6fc14946744b4e223c54fd7248890e6b4ab",
+      "bytes": 4670
+    },
+    {
+      "path": "Components/Inc/byte_ring.h",
+      "sha256": "76dd91b5267c4a8dee56fbde62ea32cf5fe759de7c921d9beca0c15350ab1e64",
+      "bytes": 621
+    },
+    {
+      "path": "Components/Inc/crc32.h",
+      "sha256": "621c80bda5696c1809ceaa496d1b40a5074eff9f046d728728d2c40e8c803cf3",
+      "bytes": 288
+    },
+    {
+      "path": "Components/Inc/crc32_stream.h",
+      "sha256": "1311ebd472ebc52235a6f7503c2e6a6c3eb2001c45e8d7e11e6b1ef8a9761cb1",
+      "bytes": 394
+    },
+    {
+      "path": "Components/Inc/job_guard.h",
+      "sha256": "8a2022ee830b63c0c99d9d59ef4f3f645acfd37940eaabeade5547d1bfe3e805",
+      "bytes": 883
+    },
+    {
+      "path": "Components/Inc/swd_core.h",
+      "sha256": "d9f17b2f73239cc453173aa40a4e289591429aa8f2fa1c527d730774299ea62a",
+      "bytes": 989
+    },
+    {
+      "path": "Components/Inc/swd_host.h",
+      "sha256": "91d77cf59f9d910d4e02263ebeebaa93795a31157ea4504208c0ae270e530a82",
+      "bytes": 1707
+    },
+    {
+      "path": "Components/Src/byte_ring.c",
+      "sha256": "4a74fcae14e6e3975a8f489618fe46782178deb15cd021941e17b29daca08088",
+      "bytes": 1247
+    },
+    {
+      "path": "Components/Src/crc32.c",
+      "sha256": "538c9c82beb8d6964b4e07af5713829a01b8b6eb373dae6bdf2086e3b968d228",
+      "bytes": 552
+    },
+    {
+      "path": "Components/Src/crc32_stream.c",
+      "sha256": "29ffdfb96640067a545a43550e01fe75452c1b2f63c7536653d9a398cd4e1a7a",
+      "bytes": 468
+    },
+    {
+      "path": "Components/Src/job_guard.c",
+      "sha256": "351f2b3af9da44c6da22682bcd76518cf2c59375aa0d628819abfb475677a998",
+      "bytes": 2577
+    },
+    {
+      "path": "Components/Src/job_guard_catalog.c",
+      "sha256": "39e5896a7646f74a987e0802b26a0ebe63bdddfa2a904bcda68fdf4d03a5fc70",
+      "bytes": 2595
+    },
+    {
+      "path": "Components/Src/job_guard_checks.c",
+      "sha256": "12004447933284acc2c56003a108fadc96bbf5330cd5a427967087ac01abac55",
+      "bytes": 2613
+    },
+    {
+      "path": "Components/Src/job_guard_report.c",
+      "sha256": "3855a864807ee3db4f06d7e758923dafc9d3c32e927b3810e9d380e5e2932fbc",
+      "bytes": 2623
+    },
+    {
+      "path": "Components/Src/job_guard_report_list.c",
+      "sha256": "a53874245a7eff5dee9cea545c5b90d58214b09c74f637c0c72bd791f5d91000",
+      "bytes": 2659
+    },
+    {
+      "path": "Components/Src/job_guard_report_view.c",
+      "sha256": "0d4d7e385aed502bea53231557ba02dc061cd81f36e94ad9a19021c283e4dea6",
+      "bytes": 2641
+    },
+    {
+      "path": "Components/Src/swd_core.c",
+      "sha256": "93e7eb5c771530ca2ff7944e2ee64bcb6a7d5b9372cf42ab3b54ae490aba9ce0",
+      "bytes": 6009
+    },
+    {
+      "path": "Components/Src/swd_host.c",
+      "sha256": "d81dc1d44c8dd8e2abde5624a8384721b73789bdae078b3dc2a8fd3c55e9654a",
+      "bytes": 11928
+    },
+    {
+      "path": "Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f407xx.h",
+      "sha256": "a0e7f720b1c7c311ceb7a8ab3afba31a35d377a7ebeb6ded3237f771d9d7b786",
+      "bytes": 1350860
+    },
+    {
+      "path": "Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f4xx.h",
+      "sha256": "a6d63d055d7780e520d94f9888557c749a611df2ea3bac507636f9fcab7a4bec",
+      "bytes": 10744
+    },
+    {
+      "path": "Drivers/CMSIS/Device/ST/STM32F4xx/Include/system_stm32f4xx.h",
+      "sha256": "bdefc39e17d9fb7213b3b10721dcbfbe01708800c01ab85852eea02389e434f2",
+      "bytes": 3796
+    },
+    {
+      "path": "Drivers/CMSIS/Device/ST/STM32F4xx/Source/system_stm32f4xx.c",
+      "sha256": "c178efc65b0df9461ad5955a88fab5fbda9c7519dac222a838ccda3b8a6a689e",
+      "bytes": 28181
+    },
+    {
+      "path": "Drivers/CMSIS/Include/cmsis_armcc.h",
+      "sha256": "57b8d88cd03152f60bf74de0149ec979ae20210d86ab06e837aa69c66f27d615",
+      "bytes": 28208
+    },
+    {
+      "path": "Drivers/CMSIS/Include/cmsis_armclang.h",
+      "sha256": "da29dbad3cf27f6c86437af6bd0b302e105210742ad7a602bea51b104f1661c9",
+      "bytes": 56497
+    },
+    {
+      "path": "Drivers/CMSIS/Include/cmsis_compiler.h",
+      "sha256": "cd3cbd1c771a5252827a14c75a12e7ed975f76b9fc1577d53a74ba0e7c1af6c3",
+      "bytes": 9014
+    },
+    {
+      "path": "Drivers/CMSIS/Include/cmsis_gcc.h",
+      "sha256": "8c16d51f7884a9fc07c5cbe6f2bcd24e5e092ddc519f71d36740c2d2e2ff6a27",
+      "bytes": 62344
+    },
+    {
+      "path": "Drivers/CMSIS/Include/cmsis_iccarm.h",
+      "sha256": "a600765888c69ee60cd2d01d77356902d4ae5fa98aa7e1d73703663c96b7f87a",
+      "bytes": 28414
+    },
+    {
+      "path": "Drivers/CMSIS/Include/cmsis_version.h",
+      "sha256": "280b9fc8739aefa878d47e68d7adbd4908a15f98ec193cdba1a4b514133f5c34",
+      "bytes": 1716
+    },
+    {
+      "path": "Drivers/CMSIS/Include/core_armv8mbl.h",
+      "sha256": "220d90f3f99126e656c31c32f099ff766b32cf487f7dd77388e4c9a78e1898c8",
+      "bytes": 97995
+    },
+    {
+      "path": "Drivers/CMSIS/Include/core_armv8mml.h",
+      "sha256": "825a8799d71f3fa29690b1597dfc2dfb660b103d44e20b8185f26b4f3b4ffdf0",
+      "bytes": 168914
+    },
+    {
+      "path": "Drivers/CMSIS/Include/core_cm0.h",
+      "sha256": "1beaa04c859225f75142d055e9c5dacfc9ac1d88c82934177f745b9c5f3f4094",
+      "bytes": 42208
+    },
+    {
+      "path": "Drivers/CMSIS/Include/core_cm0plus.h",
+      "sha256": "c953256e1c1b1cd6accbbfca5d47c09a9b0534f3147b125e17e59c0ae6c30ed7",
+      "bytes": 50464
+    },
+    {
+      "path": "Drivers/CMSIS/Include/core_cm1.h",
+      "sha256": "460281028a261740cd5ec86840bed01c480d70ba5b54a0f9938d4cefadfd486b",
+      "bytes": 43456
+    },
+    {
+      "path": "Drivers/CMSIS/Include/core_cm23.h",
+      "sha256": "6303efec943ca0f9eccdab8fc39200d6f95dc943d4051198e0d49f24395028a5",
+      "bytes": 104628
+    },
+    {
+      "path": "Drivers/CMSIS/Include/core_cm3.h",
+      "sha256": "368296087a925cf78133d27e0854d748605441915e0f4fece93f2f97eea68adb",
+      "bytes": 111854
+    },
+    {
+      "path": "Drivers/CMSIS/Include/core_cm33.h",
+      "sha256": "7f1b6a76b119e1e1680f756da897929f63d98133442c5115678af60adf20f1a8",
+      "bytes": 175600
+    },
+    {
+      "path": "Drivers/CMSIS/Include/core_cm4.h",
+      "sha256": "738dff259c25e68ed2529baf425315d8dae1af5dac6c11b66bfdef82e78e86c9",
+      "bytes": 123607
+    },
+    {
+      "path": "Drivers/CMSIS/Include/core_cm7.h",
+      "sha256": "6b75e3bef1eb81e0d3e2c311ad26fcdbac4cde2cd3462a62b81a23f6aec0e55f",
+      "bytes": 148588
+    },
+    {
+      "path": "Drivers/CMSIS/Include/core_sc000.h",
+      "sha256": "d1528d13fbf91da620ef977e99802d83ded093c0521c04cad128da23e3001524",
+      "bytes": 47249
+    },
+    {
+      "path": "Drivers/CMSIS/Include/core_sc300.h",
+      "sha256": "fa514ea0cf5327b0523c2bdfebfb76fd2e69f972e5f60fbfb94ade56b31c722b",
+      "bytes": 110523
+    },
+    {
+      "path": "Drivers/CMSIS/Include/mpu_armv7.h",
+      "sha256": "b0b6da4ec744b5f547a94e60e24b0a6ff6bb7307d3f81a83d0b7c3a64dc29326",
+      "bytes": 11711
+    },
+    {
+      "path": "Drivers/CMSIS/Include/mpu_armv8.h",
+      "sha256": "8280a1d4d3d25f60cdc05b84718cf504f02b7265fc3b7c5790cb29cd7dcf116c",
+      "bytes": 10958
+    },
+    {
+      "path": "Drivers/CMSIS/Include/tz_context.h",
+      "sha256": "7fcc21fc190f6fd970390e9caaa6a86d72fd10f9edf4efab36f12aecf1a8baa0",
+      "bytes": 2757
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/LICENSE.md",
+      "sha256": "603d3ea5490f6ceace1a8150188045f8a1240e96b8db9be52005f99159056550",
+      "bytes": 1484
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal.h",
+      "sha256": "11299f5cbd709eb0623354bc285cd6403c281244c323ebd9667519d70a5300fc",
+      "bytes": 12898
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_adc.h",
+      "sha256": "01afa441d6f80901d4bb0b3383b08c8ee348d5a8a96256e46e2fada64f881c1c",
+      "bytes": 46773
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_adc_ex.h",
+      "sha256": "5bcefe6ea7d077f77920f27f283e16c6c0bf88a8a57332ea3dc2a5c7f4b2fb55",
+      "bytes": 26377
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_can.h",
+      "sha256": "313b598eecd02b0aacaeb3c9716f85a7ef973f5783ced26ab79cfbff433caf83",
+      "bytes": 43959
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_cec.h",
+      "sha256": "f771a0f3dfa48d4b07dacc7ec5ff413253f51cacc25fa2e1fff0c755ad3e6671",
+      "bytes": 36092
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_conf_template.h",
+      "sha256": "daf490dc12e53491e6898b8a061576f06f0accf114d6d07ba15d17c340ca5f9b",
+      "bytes": 20414
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_cortex.h",
+      "sha256": "f2d8d6c2f27b0203c35e986275f612feba01bd4f835560fc5df839102369b585",
+      "bytes": 17553
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_crc.h",
+      "sha256": "c9981cc84780636fec8846ccbd315bc2d885c1202076ebf16f074153965d68e5",
+      "bytes": 5255
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_cryp.h",
+      "sha256": "ee12d5f04437a73d6b877f7bc03f8aa1c36d4d904569734fd876963a38c3a554",
+      "bytes": 27132
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_cryp_ex.h",
+      "sha256": "d54d38aa3223cb7ff4763ac7480ce30f10195d62a0474f7cf79465b0c45d5ce4",
+      "bytes": 3530
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dac.h",
+      "sha256": "efe27ed32a52a0887a959e6611f30b31b0c7d488ac4603c88e07329839312163",
+      "bytes": 18661
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dac_ex.h",
+      "sha256": "879c639d2ec5548a76c859f4c344855012705e1f20f211bdbd3493de0e534dff",
+      "bytes": 9993
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dcmi.h",
+      "sha256": "8b9e547e42ec80e5ea25afeef900adbe003b05c1ee2573e84c408603ab3361b5",
+      "bytes": 23780
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dcmi_ex.h",
+      "sha256": "ecc12e10f2ed957df63a35c1a81bdca1d1d2065d8b462e83d67c23caabd79725",
+      "bytes": 9350
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_def.h",
+      "sha256": "07a4a9a1a1088c1a0936321879e6362f7b86838e19d7d8c225292b89040e87a6",
+      "bytes": 7582
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dfsdm.h",
+      "sha256": "69d43b2312ea892bab24beb64094cc1320489c339b0e6f684fe4ea84ffebfde0",
+      "bytes": 64481
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma.h",
+      "sha256": "ed211f05fdb42ce4c647ad588c03c64764263594ec079908112437cdf6af80cd",
+      "bytes": 38849
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma2d.h",
+      "sha256": "dd9e930105d836ef9eb471059731d913da03d32266b50fa44e99d8ef5178b160",
+      "bytes": 27874
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma_ex.h",
+      "sha256": "cc1cc94a98945e793e7e73ead38e73138c3816b6a8bb475edb09d4adb9b80b39",
+      "bytes": 2931
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dsi.h",
+      "sha256": "b14f93e40d54c069cf7bbc48fab45097bf0dfb84e41e66d738288abac5b3c779",
+      "bytes": 57159
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_eth.h",
+      "sha256": "1880f7c3720b685ab7cd679239722819bc45bf9c01628bbb2fdc60f21ab6451d",
+      "bytes": 111711
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_exti.h",
+      "sha256": "dc58f7410e33afd9bf372b2bfcd53ee2a68e38475f6029c8f0f4436e3b1289b9",
+      "bytes": 10295
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash.h",
+      "sha256": "49ace9937ba7d18c10c7806f94a12b19cf5cc7e2434424235e36a387a0c60ed3",
+      "bytes": 15041
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ex.h",
+      "sha256": "b008dea9d48f83e11b90d806d8a8565394d59b093f8769ede0dadd1012272be8",
+      "bytes": 65442
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ramfunc.h",
+      "sha256": "d4991e679c01ce5bcd1cedadad0e25d0541e4997a5c10a7dd717cbe15b81c198",
+      "bytes": 2476
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_fmpi2c.h",
+      "sha256": "59af5631400fbbd2b66325006457a3749b93a6710123757aa61928645ca52a9f",
+      "bytes": 39724
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_fmpi2c_ex.h",
+      "sha256": "834261589418ec9b6a5fb0219ee19d2520c0c7349850640bf6a477085f2debee",
+      "bytes": 4345
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_fmpsmbus.h",
+      "sha256": "e77c33aead4560bff1a0e97ffefb7ed502bb02c49e4c02cd47229431f9492cd4",
+      "bytes": 39779
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_fmpsmbus_ex.h",
+      "sha256": "4a1c15b1736c398e6bb13d2658ee49c9ca018ad469b710e7b5137de430904d84",
+      "bytes": 3971
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio.h",
+      "sha256": "a0c3bc2771cddea3d8a13f5c1a854e9dd7140a307d904835834b1b4ce20e2b5c",
+      "bytes": 12406
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio_ex.h",
+      "sha256": "259ced57e0e31cbbc0c552741af592d6a51f5b8eee8a4caaecad4ce75108d435",
+      "bytes": 82784
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_hash.h",
+      "sha256": "0979bd49b17bb49726adf0d90a507013a7e57bbb5b591908d10fa9c1599b002f",
+      "bytes": 25437
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_hash_ex.h",
+      "sha256": "0349e2e78b085bda72321e1a5b5321af05453d495212dcd079abc14264665617",
+      "bytes": 6157
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_hcd.h",
+      "sha256": "9223f062bb5bace6af33e68811947f0154de527a7da8834fd0679d376621ab25",
+      "bytes": 12737
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_i2c.h",
+      "sha256": "8bf26ee0cf2ac4d668c859d20d84a613b27ca1c94e12763ddb9d6fce358f68ef",
+      "bytes": 35697
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_i2c_ex.h",
+      "sha256": "0b08b0a12205869226b0f6afb127accb539af41094d1a5641062ccb5d62e236b",
+      "bytes": 3267
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_i2s.h",
+      "sha256": "20ff8eb16648943fa62480438e4a1c4c9fb878985f5b023285b8178070be606c",
+      "bytes": 27628
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_i2s_ex.h",
+      "sha256": "5fec96b96a0ae81b0a074dabc4c5004c84c25bce60f0fb319f28ce4e7742f4c8",
+      "bytes": 7590
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_irda.h",
+      "sha256": "f898bad8a0bd7bff5cb55f3ebc9b5023504e62e3d4d13874a6ff2dc26d3f8e41",
+      "bytes": 32302
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_iwdg.h",
+      "sha256": "7006e59aa6dc9f125e884cfa0a63508914ec29bd2d3a44150e576376c84af212",
+      "bytes": 7005
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_lptim.h",
+      "sha256": "1437e1ae6c82923a1900d1c548b77aa7f3640db09ccfd9100721828c5a21bbfd",
+      "bytes": 35648
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_ltdc.h",
+      "sha256": "d67757417e2fded59b1ca4a2009271e4b895399616b858fae4caf199cb70d9a2",
+      "bytes": 32237
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_ltdc_ex.h",
+      "sha256": "e9168035db8f2bc10e1f5c0fc3213da30ab34a291aa5f640df2c042327e21261",
+      "bytes": 2629
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_mmc.h",
+      "sha256": "5b6527a710a9f8db4bb161f81361d23d48c157a6b0baa3d685191529213896ce",
+      "bytes": 39316
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_nand.h",
+      "sha256": "8d3a62d1623f82d817ffe486648cbb0095878271d71657209719acd361d42dbd",
+      "bytes": 15399
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_nor.h",
+      "sha256": "04e283ae45a849ce60a29bc0c7f45ffa64ea1dafd6526e61b13ebbfabcfe259c",
+      "bytes": 12274
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pccard.h",
+      "sha256": "268d171f99ca9230c6e16b4ef7144bd2514992e710741d5ae47f6f8ca448cd8d",
+      "bytes": 12457
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pcd.h",
+      "sha256": "31aa76fe01979664c59578e528d97967910613d920481df93a5593e8aee3f82c",
+      "bytes": 19737
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pcd_ex.h",
+      "sha256": "623238bef2c2a4505bfb8927b1eb861836e183996b8816a234146d5bf6b86560",
+      "bytes": 3562
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr.h",
+      "sha256": "dbca0e7c98403d5b1be330db65d043c71d0d3035658337d66fd6619d8b8b3305",
+      "bytes": 14712
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr_ex.h",
+      "sha256": "5606b1bc814da0e27e231393ea507b476f76f6826ea8e989048aaaf3f6845ee1",
+      "bytes": 16409
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_qspi.h",
+      "sha256": "137b39d8e2169c18a12b55a60327f9a472163e16afd848d5087207a8adcc6568",
+      "bytes": 39703
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc.h",
+      "sha256": "1fbdf8e8fc4982cc68b976db7f2249fcf3ce1549d671d5766b068e960bba052c",
+      "bytes": 75293
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc_ex.h",
+      "sha256": "fbb76ff293619d841ca23f4410334d7250762d4a1b0d85a79c357f69619b9cb9",
+      "bytes": 442744
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rng.h",
+      "sha256": "3d8246d7cb6fa1881a138cd0512f951165428ea8b0354ee67e0b7bbffcb193cf",
+      "bytes": 12349
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rtc.h",
+      "sha256": "347539154297f15cfbf788ddca9d21f573c8b1b8ca2f926d4a500d637b34e3c9",
+      "bytes": 38196
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rtc_ex.h",
+      "sha256": "0fa15849d8ae1ba6e447acec923d285f9efe6f4e08895812052805ed0f47e6c8",
+      "bytes": 45080
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_sai.h",
+      "sha256": "b7acc072569285852b6165a9fd4a2888d586149482ca8a233aae3e67afd77b51",
+      "bytes": 39390
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_sai_ex.h",
+      "sha256": "7dde5234e5ff61e46272e3828e5bdbb79dc6db2eee3f0780f266236dab3ca1af",
+      "bytes": 4072
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_sd.h",
+      "sha256": "c875db8d8e7a2e70a4894d8752222d309ada5f0dae8dfeff30971e73725462e9",
+      "bytes": 38657
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_sdram.h",
+      "sha256": "a54ba8006a68559f53abd6e25ec4e1deb0eeba51fc85b613d1d86b9af6dc8997",
+      "bytes": 9403
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_smartcard.h",
+      "sha256": "4843a64cac6ed4f069eec208b64f171b62093de885fd8a4130f0c357bf5f2540",
+      "bytes": 38806
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_smbus.h",
+      "sha256": "fd3a8a5169b64bddf2c162de9250c7e94b7744c84862c85d474a480b1c128c6c",
+      "bytes": 33681
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_spdifrx.h",
+      "sha256": "f69ed1042eb7142f7fb0de8e3e8471cce32edfc5f3fd38201ebedc33919210cc",
+      "bytes": 25913
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_spi.h",
+      "sha256": "2d3dc767374c95d63366b855fa2336914830dc455073195668faad0d811d5a65",
+      "bytes": 32592
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_sram.h",
+      "sha256": "0ce30c77304b3cd94f8f11f70ebaf81d8ff978ae3a12cb7bcd46c43256ba8c8c",
+      "bytes": 10107
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim.h",
+      "sha256": "9d46481862dfdb14f9a120d3dcc7dc544d7186567439232c8cedb8a863b80df2",
+      "bytes": 113290
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim_ex.h",
+      "sha256": "28a9237677bd2138cdc77abd7ba5966ce5fc53f175c8b105d4237430a3e01f88",
+      "bytes": 16944
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_uart.h",
+      "sha256": "fde1fb8df86092a52024cf5450bcac9383304a3691e744569d1272c816bb2b24",
+      "bytes": 43167
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_usart.h",
+      "sha256": "d9f64481117bb54440afb5d09b4b2dfc1db5a62d22edf901f298e62abc651129",
+      "bytes": 29699
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_wwdg.h",
+      "sha256": "3053d1feb7cbb8f41fa31e5ac552df9a5838c7e00c72eedc6518b4d612875312",
+      "bytes": 10379
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_adc.h",
+      "sha256": "cfe3e3b1b98139cb377608e2b97d3ce539b410ef94cbef6a4e3451969c6bb9a6",
+      "bytes": 287950
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_bus.h",
+      "sha256": "a133d2a1862f3c126098e8d30a332373033d8e33fdf7e35d045a78c0bec0508f",
+      "bytes": 102092
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_cortex.h",
+      "sha256": "112411ef329834e9059e56384ab5fd59a65b2ace4f0abc44faab1a93897b7d91",
+      "bytes": 24997
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_crc.h",
+      "sha256": "ab46ea91aa247c5019b634a0f1096a745bcc7f3cc6a42a34a6c7aa2d35ac5d3e",
+      "bytes": 5707
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_dac.h",
+      "sha256": "92c5b1b77700fb375f1dff9a06a0686b78a5fd7aff7b55f3818fccc389c801be",
+      "bytes": 68195
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_dma.h",
+      "sha256": "31fadac6a5bca7793b1226a9c373d604fd38bce901f1c3d3d4e7be92af58d3c5",
+      "bytes": 108588
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_dma2d.h",
+      "sha256": "0808037f37653a42a13a70518f20fb7f057e8d8fcdac7588f410b74620862071",
+      "bytes": 75610
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_exti.h",
+      "sha256": "0699c0fa43de3552e4aedbedc83c6204d913b043c8202807039c28ad0774ecb6",
+      "bytes": 35191
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_fmc.h",
+      "sha256": "95783f0a4860da529fbb771f4a3e61b393a96d5c7c692c7dece75f554255226d",
+      "bytes": 61771
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_fmpi2c.h",
+      "sha256": "132fc500340c5185201fb2bc45d7ba24d5ee94aabbf5de847628f5bcc6536888",
+      "bytes": 89504
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_fsmc.h",
+      "sha256": "6b68573333f13cea49af46bbb0560d714597079b411b7cd015b418e25841984b",
+      "bytes": 46721
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_gpio.h",
+      "sha256": "d59789cbb8a7de25123a88dd8e181cf05b8cff540b32fb974db946c9a4f88937",
+      "bytes": 38550
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_i2c.h",
+      "sha256": "8c615dcde3e4170c0caa7f0b1b9ae94da441dc389c655101f194457239530adf",
+      "bytes": 69661
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_iwdg.h",
+      "sha256": "73c1712636a6e652f43436139e54b9392a01324463c91103d8ee92723f5bda6c",
+      "bytes": 9554
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_lptim.h",
+      "sha256": "6a225596a2d4ecd6d26e936f360cebaf881f7bbc98fe2696563f2a3048682833",
+      "bytes": 51611
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_pwr.h",
+      "sha256": "e9f58c4673214459618091e633a9aeb26c499f25747aff055ce4f1d85e9bb477",
+      "bytes": 32709
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_rcc.h",
+      "sha256": "a1e70a8ad778ae98f26a621181cbf444749ddc22013f6e56e686fd58b95462c8",
+      "bytes": 348439
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_rng.h",
+      "sha256": "cf1833f587d0cfd5a0074b8e42efc2276e8e98d874b6df4ba5ad9af89663a49d",
+      "bytes": 9155
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_rtc.h",
+      "sha256": "88aacd1b9f1b6bf266c8cf9e3ed2773c490eb2b3a0ac706f52af33e5d5568290",
+      "bytes": 147239
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_sdmmc.h",
+      "sha256": "4de4b76b8643a82d211bb9b115b406a211b2551932ce47425d9a0f17ea8a2bae",
+      "bytes": 60359
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_spi.h",
+      "sha256": "f2ca010f00517b81d36a702b3e2ea6f60218ba08b8e0ed03da9f870aeb2862f7",
+      "bytes": 67934
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_system.h",
+      "sha256": "965b4df0745e5f4d0a696e89a8d97bcba9227b8ec1835c4b602338274542e60c",
+      "bytes": 72473
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_tim.h",
+      "sha256": "4ed787c9a1ecc331bb6c74af0cc9a050325f718950393703285a3fd3bdd3159a",
+      "bytes": 173773
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_usart.h",
+      "sha256": "1c8d3862f416e91008045e4b2a8dec8ee697b4f03c4d5f73191a01172c4267f2",
+      "bytes": 99908
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_usb.h",
+      "sha256": "da2ac811ab694035d29ad779b2c6541234153d7f8797b0b0eeca59b1926e9887",
+      "bytes": 20298
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_utils.h",
+      "sha256": "8bd1486f0bb40ffe9748b6a4c546c3a00c023d23b3adf89780614e9aa2b4c41c",
+      "bytes": 11063
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_wwdg.h",
+      "sha256": "bff5be28d37eb6395ca1d3a6af92aee0ade56066cc3fc07bdda3181c42614dfc",
+      "bytes": 10628
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Inc/stm32_assert_template.h",
+      "sha256": "48263680a9ef62218f9b06c396f2c9612903b8ca34303c0f1d185481d55045bb",
+      "bytes": 2223
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Inc/Legacy/stm32f4xx_hal_can_legacy.h",
+      "sha256": "543bed78bd38b6203fbd15b7eed27cccf58e89216e993e28170af55e779adec2",
+      "bytes": 35812
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h",
+      "sha256": "ae11dcf1db5c761ec72dd2c80dd8f579c53a0b7c991ca03dfaef7adad52eefb5",
+      "bytes": 193776
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c",
+      "sha256": "1839cd7eff2abd260fff153dd09099d11ddafac897eae8aa1fbf80ab9f8a3a67",
+      "bytes": 18922
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c",
+      "sha256": "284f4f276ba6a5b3938b4e04371fad1bb8a193ba1a48a5f2227b7ebcccbee65e",
+      "bytes": 19354
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c",
+      "sha256": "f5c9be9b38748729eb576778ad4a9e1db1b7684757ed2f76e28a826e70d80f0c",
+      "bytes": 40975
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma_ex.c",
+      "sha256": "053e6d5a07d79d693f2e6e6dadcce094d4df7db958f7c51545295fa41589b47c",
+      "bytes": 10765
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash.c",
+      "sha256": "d44e97fe3edf71496d8945aa7583f07e1a583c00c80d94818cb6598a794b3cb4",
+      "bytes": 24797
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ex.c",
+      "sha256": "b89eb6f00f456a40f029a23f67d38c26c2bf9c276620099f80d19c85b084d75d",
+      "bytes": 52016
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.c",
+      "sha256": "1fd44f4bc05fa30c57473031dcbe7712a401022651b907a9cadca91f33146579",
+      "bytes": 19569
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c.c",
+      "sha256": "8b5ff5de660bf1009cac724c88b9e7b2a4265423a42190b394eef213bc699d69",
+      "bytes": 235867
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c_ex.c",
+      "sha256": "8b85421fe815031086e964fdc437886b90b5b308501d83651177021195d6cca2",
+      "bytes": 5710
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr.c",
+      "sha256": "e3871d182e08e8df39fdf44b95a50c2044c5710540f86b25361c18a65b919d1f",
+      "bytes": 20380
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr_ex.c",
+      "sha256": "162086981ff41b78e08bfb4c526500e07bf5edac59deaad3e367f2acfbc81434",
+      "bytes": 23558
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c",
+      "sha256": "103d6eb1b0f808de7d9e723abe61c229ae644b6da658acfddb3039308c8880c0",
+      "bytes": 41847
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc_ex.c",
+      "sha256": "c76ccea0401869aec36dec95378950d80483cb696d05bc5f4cd96cbd67876225",
+      "bytes": 156542
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_sd.c",
+      "sha256": "1c2343f18e9b208fed132cdc08f0d85ab10be73b49b7394e6a93e389c79c1041",
+      "bytes": 105672
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_spi.c",
+      "sha256": "2ab503cd3a5569a172e4b793c28b9546ca97ec51d6a665af79716000cfa08cea",
+      "bytes": 124148
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c",
+      "sha256": "4551ab1934d2f37de6f3e6afcf7d3bf9e1d918f48f5d11299daebb85e9e793ab",
+      "bytes": 110836
+    },
+    {
+      "path": "Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_ll_sdmmc.c",
+      "sha256": "f6938329c0b5b37c9d93939db16aba16641de737fea0ddb17fff97154b18bf35",
+      "bytes": 50116
+    },
+    {
+      "path": "ThirdParty/FatFs/diskio.h",
+      "sha256": "8824f78f2b4fba97cdb4ee827ea4eb86fceb66fa7933ff5f9dc0b3f99b201e3b",
+      "bytes": 2720
+    },
+    {
+      "path": "ThirdParty/FatFs/ff.c",
+      "sha256": "a6938c99498603df619eac8fc9fb1155da50023aefb12afa5d7bbf1d0f4b6590",
+      "bytes": 253954
+    },
+    {
+      "path": "ThirdParty/FatFs/ff.h",
+      "sha256": "46e9a88e181289ff68a5bf7faf63a6ac2cc0f04f49f6cbd94073e42720960d95",
+      "bytes": 16109
+    },
+    {
+      "path": "ThirdParty/FatFs/ffconf.h",
+      "sha256": "badb1b38fc9494cbf042e02e07f8d94522d2988b7d9c37d445ae841f8265d27a",
+      "bytes": 12429
+    },
+    {
+      "path": "ThirdParty/FreeRTOS/list.c",
+      "sha256": "c2fc08cedee309c4456c37ddc857b23ee35f842de235db509f65474298da1081",
+      "bytes": 10993
+    },
+    {
+      "path": "ThirdParty/FreeRTOS/queue.c",
+      "sha256": "fb175135c28fb86be25177fcc9f681dc22f3a2b1850f9a19b608a15661aa57bb",
+      "bytes": 83729
+    },
+    {
+      "path": "ThirdParty/FreeRTOS/tasks.c",
+      "sha256": "887e74e5828dbf8c11b91b2e5d24e432f2f19b66fc65ca9417469436fe95230f",
+      "bytes": 157816
+    },
+    {
+      "path": "ThirdParty/FreeRTOS/include/croutine.h",
+      "sha256": "a74da2025bbbc47038926ce21f4a7d1a3d68849edb21c101c9820ea0c9eebc65",
+      "bytes": 29133
+    },
+    {
+      "path": "ThirdParty/FreeRTOS/include/deprecated_definitions.h",
+      "sha256": "ac4d01a500151556b7973c69d4b8077622c524cfefb09a3ccbc08d949ce8488d",
+      "bytes": 10168
+    },
+    {
+      "path": "ThirdParty/FreeRTOS/include/event_groups.h",
+      "sha256": "696a3bf69cba8db6e43e72e855ff3718869d27e29e646ad7e6247351f14c813d",
+      "bytes": 32882
+    },
+    {
+      "path": "ThirdParty/FreeRTOS/include/FreeRTOS.h",
+      "sha256": "1b821b20cda3a2da1f23df6301e55692491aa06fe7802a6c101e9050bf6e6836",
+      "bytes": 34633
+    },
+    {
+      "path": "ThirdParty/FreeRTOS/include/list.h",
+      "sha256": "fedc7a497f9bcf75c10c9b75ecaf51d820b446d7e3d3f231f83bd6e34f5444cb",
+      "bytes": 21169
+    },
+    {
+      "path": "ThirdParty/FreeRTOS/include/mpu_prototypes.h",
+      "sha256": "1d42f565cb63958ff03af8ce735891c78a9bb790b8864a9f50cbe00f6e339b59",
+      "bytes": 12288
+    },
+    {
+      "path": "ThirdParty/FreeRTOS/include/mpu_wrappers.h",
+      "sha256": "973a6bbafc1b64157c30699e1294dc1c4f536b17da8e1a7f0cb20a50283e2157",
+      "bytes": 10234
+    },
+    {
+      "path": "ThirdParty/FreeRTOS/include/portable.h",
+      "sha256": "cef17f5d93bf6423adba9785cbd0f85e453aa80c3d3f725a2866bae8b99c65b5",
+      "bytes": 8684
+    },
+    {
+      "path": "ThirdParty/FreeRTOS/include/projdefs.h",
+      "sha256": "2c5adb8966188f2db65492cc26020b4354befab6842dc966d0a42f3dc6858d38",
+      "bytes": 8184
+    },
+    {
+      "path": "ThirdParty/FreeRTOS/include/queue.h",
+      "sha256": "09ca388712463be39b1fb768a720390bf3f9ef5e990f22cf2ffb6e4e8a4d047a",
+      "bytes": 67336
+    },
+    {
+      "path": "ThirdParty/FreeRTOS/include/semphr.h",
+      "sha256": "b76dd6d4e22d24509f13f6a11634d7451c99552f2f75f99f366154e68fd37e14",
+      "bytes": 50410
+    },
+    {
+      "path": "ThirdParty/FreeRTOS/include/StackMacros.h",
+      "sha256": "8de3f81b2ab091d3928dd41d92a1efa49ff14e3f0fbfac037ac70589af90e202",
+      "bytes": 8550
+    },
+    {
+      "path": "ThirdParty/FreeRTOS/include/task.h",
+      "sha256": "b0610dc1a3e35e988a19b493cde3c96123dbae3bedfcff48a8f6df04df4cff65",
+      "bytes": 95351
+    },
+    {
+      "path": "ThirdParty/FreeRTOS/include/timers.h",
+      "sha256": "a2394c90ee22e03fef763df9652af17b42bb86217cc4994135352353203c73ff",
+      "bytes": 62241
+    },
+    {
+      "path": "ThirdParty/FreeRTOS/portable/RVDS/ARM_CM4F/port.c",
+      "sha256": "f3d0503ea093f738115fa31b0c8dbace434ac863a775ca237d77cca454fa4512",
+      "bytes": 29396
+    },
+    {
+      "path": "ThirdParty/FreeRTOS/portable/RVDS/ARM_CM4F/portmacro.h",
+      "sha256": "64b120f93220caf6a402e660287b9d503b2aaca6e7ac88df78bf60de165ed9af",
+      "bytes": 10963
+    },
+    {
+      "path": "ThirdParty/LVGL/LICENCE.txt",
+      "sha256": "6a916130a36e83a79bb0dca6c6a7bfe60a67af7d118605e2b7b23bd5ad5c4eb0",
+      "bytes": 1072
+    },
+    {
+      "path": "ThirdParty/LVGL/lvgl.h",
+      "sha256": "28d682955d95cf961ec3878f6c0982678a8e624e54f99c2ba928c02be67f04c2",
+      "bytes": 2812
+    },
+    {
+      "path": "ThirdParty/LVGL/lv_conf.h",
+      "sha256": "aee27e8cf99ada160c19d6d250dca2cc1efcb1aad2799aae8e3a511958eaa342",
+      "bytes": 25668
+    },
+    {
+      "path": "ThirdParty/LVGL/src/lvgl.h",
+      "sha256": "68f18aa6f024c7aa88d32061fee5e620dbcee527e251454db34acd9438517465",
+      "bytes": 599
+    },
+    {
+      "path": "ThirdParty/LVGL/src/lv_api_map.h",
+      "sha256": "86e47b572ccdaa61fa01c1dba4366caedcf11f85244ca946055b90f56ddc22a8",
+      "bytes": 1934
+    },
+    {
+      "path": "ThirdParty/LVGL/src/lv_conf_internal.h",
+      "sha256": "9ae435a1d8e50c39bfeed67f577e0ece1063fa739e2b12fda7ef344fa16b04e0",
+      "bytes": 75495
+    },
+    {
+      "path": "ThirdParty/LVGL/src/lv_conf_kconfig.h",
+      "sha256": "6ff20061450f299bc0ce59437a34d22124ba07c51bfc64fcf41926609a054323",
+      "bytes": 6916
+    },
+    {
+      "path": "ThirdParty/LVGL/src/core/lv_core.mk",
+      "sha256": "4e484856a86a70f8cf62c61e5c2b94cf97f5a1296e23466b5fa227a495270674",
+      "bytes": 494
+    },
+    {
+      "path": "ThirdParty/LVGL/src/core/lv_disp.c",
+      "sha256": "a95df1c394479ee9f43af41303c01d95d8e232d3baacfb4512a367dbc65d5897",
+      "bytes": 15528
+    },
+    {
+      "path": "ThirdParty/LVGL/src/core/lv_disp.h",
+      "sha256": "4cdf3acd468375d0f1f918b2a3d50cb820265655ed7ef67ffa066c3dfd778e31",
+      "bytes": 7601
+    },
+    {
+      "path": "ThirdParty/LVGL/src/core/lv_event.c",
+      "sha256": "826e48a359a50c5bd4e9e3d8f53375c7392eefd7667083dd6e85a1f7a445c63f",
+      "bytes": 14827
+    },
+    {
+      "path": "ThirdParty/LVGL/src/core/lv_event.h",
+      "sha256": "b906f6141ce601c07ac5cd1cab65c1d2fe28192cc12782c4362aff939d2a7550",
+      "bytes": 15643
+    },
+    {
+      "path": "ThirdParty/LVGL/src/core/lv_group.c",
+      "sha256": "eb3a038897cde40f0ff519017f02a25ea355c776516c6507fe8368c474f27033",
+      "bytes": 13875
+    },
+    {
+      "path": "ThirdParty/LVGL/src/core/lv_group.h",
+      "sha256": "faff4b13effd63da9ca857ffcb6c7f82ed3f52b81656e3017a1347344e48f8a9",
+      "bytes": 7840
+    },
+    {
+      "path": "ThirdParty/LVGL/src/core/lv_indev.c",
+      "sha256": "a8df0a63cdeda4ccb1d7c9256082f5c1f9d98dc6a95069713b341185040d9bd2",
+      "bytes": 44580
+    },
+    {
+      "path": "ThirdParty/LVGL/src/core/lv_indev.h",
+      "sha256": "10aac9ffdf5105b8e699f2e6e4edc604fd176409a52a499377adc85e5e6f3382",
+      "bytes": 5189
+    },
+    {
+      "path": "ThirdParty/LVGL/src/core/lv_indev_scroll.c",
+      "sha256": "7a2588aa14c8a97123fd7d280e2caabc0dc20c384b7bc03dbcfed23bbc02e9f3",
+      "bytes": 27711
+    },
+    {
+      "path": "ThirdParty/LVGL/src/core/lv_indev_scroll.h",
+      "sha256": "3b552db89aeeed85dd2cbdaafcc66f040459063465f07dad745f9fb89aba861f",
+      "bytes": 1544
+    },
+    {
+      "path": "ThirdParty/LVGL/src/core/lv_obj.c",
+      "sha256": "6aeac92a60e00681e0c8baa26dbca6e7c3f168767a8599a5fb57bf9cc524e943",
+      "bytes": 31095
+    },
+    {
+      "path": "ThirdParty/LVGL/src/core/lv_obj.h",
+      "sha256": "c0df5c48acf32b3e9b10223d24f00fe5d63f1ba98472ef661b1c9ada2aa4494f",
+      "bytes": 14382
+    },
+    {
+      "path": "ThirdParty/LVGL/src/core/lv_obj_class.c",
+      "sha256": "f56368d1f291d78871eee167f1ee1900ab2882693de09ee3f50caafaeedf1f77",
+      "bytes": 5859
+    },
+    {
+      "path": "ThirdParty/LVGL/src/core/lv_obj_class.h",
+      "sha256": "7fe17ea5a2b949a66825a1b8165c2f863046b03eaae67d1b8667466fee342c5b",
+      "bytes": 2554
+    },
+    {
+      "path": "ThirdParty/LVGL/src/core/lv_obj_draw.c",
+      "sha256": "4905ebe2aa996aa6ee8b6ad5f03ecacd1e0863b594c130480c2f34878fc8f517",
+      "bytes": 14601
+    },
+    {
+      "path": "ThirdParty/LVGL/src/core/lv_obj_draw.h",
+      "sha256": "d9b69e183af16ab8b9a26f85ead4147f961fbf15988e117658f84fd7002befe1",
+      "bytes": 7451
+    },
+    {
+      "path": "ThirdParty/LVGL/src/core/lv_obj_pos.c",
+      "sha256": "ec97096930c6b6de19ba94dd694c76c7cb22d1bb5c2850cb7bd5eed00bb31e0b",
+      "bytes": 37967
+    },
+    {
+      "path": "ThirdParty/LVGL/src/core/lv_obj_pos.h",
+      "sha256": "57edddf04ad0fb8517dbe86ef6349501399ae26012c2297fa144fd5cc62fbdf6",
+      "bytes": 18917
+    },
+    {
+      "path": "ThirdParty/LVGL/src/core/lv_obj_scroll.c",
+      "sha256": "4f30bdab4c2cdef8b1dd0dce3531663d8f8f5f175a589f12c074d263fb350498",
+      "bytes": 27672
+    },
+    {
+      "path": "ThirdParty/LVGL/src/core/lv_obj_scroll.h",
+      "sha256": "15aa04a8f7f4be0af63d120c7a2be1cc4ee9e43df99cee85f5b0d62a8c244e57",
+      "bytes": 11106
+    },
+    {
+      "path": "ThirdParty/LVGL/src/core/lv_obj_style.c",
+      "sha256": "1481606c16bea7ec3073c3bf1ec7e55eb0232f48b8bc64ca31ccda72ad99f329",
+      "bytes": 30922
+    },
+    {
+      "path": "ThirdParty/LVGL/src/core/lv_obj_style.h",
+      "sha256": "41d138bde78f9cf30c8413566eb8d4e817b83145a8bb7cdfdb58c28d952101f6",
+      "bytes": 8869
+    },
+    {
+      "path": "ThirdParty/LVGL/src/core/lv_obj_style_gen.c",
+      "sha256": "1c30bffb08f66364303c361bc59a068311efbbd6bdafd9439e3519cb05a85da6",
+      "bytes": 20675
+    },
+    {
+      "path": "ThirdParty/LVGL/src/core/lv_obj_style_gen.h",
+      "sha256": "ad81cbb68af6f09666bd09136b52ecc1956fdaf6991db0f8e30481efc14dd576",
+      "bytes": 29539
+    },
+    {
+      "path": "ThirdParty/LVGL/src/core/lv_obj_tree.c",
+      "sha256": "9bdaa6503c5d5a936e00327d6d472e2405a15c79acbb7cac63e240d9b61bf280",
+      "bytes": 12430
+    },
+    {
+      "path": "ThirdParty/LVGL/src/core/lv_obj_tree.h",
+      "sha256": "930140c278836e36c14aef8b83e54a02eac78c8503ec2dbc0db546c8b66baf4b",
+      "bytes": 5025
+    },
+    {
+      "path": "ThirdParty/LVGL/src/core/lv_refr.c",
+      "sha256": "c4e78049e2322f4679296bbd5fce0053e2ff0e95bfe1e05733fdf01b971f3d53",
+      "bytes": 43033
+    },
+    {
+      "path": "ThirdParty/LVGL/src/core/lv_refr.h",
+      "sha256": "e5bce21ae5175f5c2ed622039aac59a594531878b28be17381f55d535079eebd",
+      "bytes": 2678
+    },
+    {
+      "path": "ThirdParty/LVGL/src/core/lv_theme.c",
+      "sha256": "90877775a9f5f6d3eaf65fba6b75e0c18628e952dfc00c3e79ebaf6526ce4983",
+      "bytes": 2948
+    },
+    {
+      "path": "ThirdParty/LVGL/src/core/lv_theme.h",
+      "sha256": "951f83d283f01c6f4c2bf1cf6f2aa30f16c068d63dcf5aee5b6c93cb5903764a",
+      "bytes": 2962
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/lv_draw.c",
+      "sha256": "b61110a739d1cb98aaa78cb414cece155880c22c79f95ae8810d10420ffeb7f0",
+      "bytes": 886
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/lv_draw.h",
+      "sha256": "166be2cf9e87842cafd140476973ee90e6dc8fe05c28b47374c4fe2e1a68ab69",
+      "bytes": 7622
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/lv_draw.mk",
+      "sha256": "97094df8a8d22a6bab92827269eb5fb149be99b9fb9d9d919961e2102729f78c",
+      "bytes": 905
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/lv_draw_arc.c",
+      "sha256": "112e6f8081cb993fc1dfa505de08b00e802f12e0c3bdd04ac382af14ffbf31ce",
+      "bytes": 5977
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/lv_draw_arc.h",
+      "sha256": "95fd2ed8a5c143e5691de5ad92928ea3fce6ee229fcdd298b140bbddcd7c9c7d",
+      "bytes": 2507
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/lv_draw_img.c",
+      "sha256": "26452e8b6bb452a2c06ebba8a83ec39c4f282989f3b462a868de386e1e95ba19",
+      "bytes": 11266
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/lv_draw_img.h",
+      "sha256": "ece6ef266440426ce364f71cfe608d6f0c3b0489587be0833a162c8bfac9abc5",
+      "bytes": 2570
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/lv_draw_label.c",
+      "sha256": "7cff972899393c62bd90c93d0dcff52f4eb320eb8bb69b173f052cc9faa57a39",
+      "bytes": 13499
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/lv_draw_label.h",
+      "sha256": "8e2a29385fc5482754e1304a3fdf97044e732a2da5c39c9e62ddecee49045fd0",
+      "bytes": 2834
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/lv_draw_layer.c",
+      "sha256": "3cc437da7f49dd716f3ca6ef8d2d9e692bd470a41b0679a1cd6f75af42e0adbf",
+      "bytes": 2722
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/lv_draw_layer.h",
+      "sha256": "bbc802d79ff87752b7548b05b82b8c4b77ad1797459baac4c965731bb0881b8c",
+      "bytes": 2446
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/lv_draw_line.c",
+      "sha256": "cb96e90034e4b473d54932d76ea256923b85c18dc7c42bcb4969b6acf4a5f9e7",
+      "bytes": 1210
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/lv_draw_line.h",
+      "sha256": "7712dbd07921a29bed4ba757ed86c9190d6f2adc1992716d5c64fe090e0b8a57",
+      "bytes": 1503
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/lv_draw_mask.c",
+      "sha256": "168d39e29cf93b3ca37cafd36445d74816485ee6615f8825ef60d911c342259c",
+      "bytes": 55286
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/lv_draw_mask.h",
+      "sha256": "42d2de494bfbcb4c477fd946a2a045d72918a9bad1ea310d8b7435f89685d7c5",
+      "bytes": 12918
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/lv_draw_rect.c",
+      "sha256": "cb8e6efff59388d34c972c989b7d0e4c11385a0bccf997ec02b3db1994baf43d",
+      "bytes": 1836
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/lv_draw_rect.h",
+      "sha256": "81464cf881e4e7deaa71928c6fda685a8bf647ca71da3a4f3a5159d7876b7e27",
+      "bytes": 2239
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/lv_draw_transform.c",
+      "sha256": "bd70591780047c78b7d75af7259bab21f73ccf8960ffa502c512757b62530222",
+      "bytes": 1264
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/lv_draw_transform.h",
+      "sha256": "a2b61654d8f6ce4916317cd11689fdfcb726d632625eca4d87de008f9a8ebf07",
+      "bytes": 933
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/lv_draw_triangle.c",
+      "sha256": "526b6c8a3ed0f16aa6169fbc8e34697e1f7670b553dfa4cdf89eaff6321991b8",
+      "bytes": 1112
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/lv_draw_triangle.h",
+      "sha256": "8b15091f30b4ea62220dd08a60487a1ce688cd58573a51d07a353192f75cbe7c",
+      "bytes": 850
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/lv_img_buf.c",
+      "sha256": "be935b4a7d08d427b24feb69184f6b96165dc69d1b62c66dfa9ffb8261b76e75",
+      "bytes": 16337
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/lv_img_buf.h",
+      "sha256": "a9e5eb5360b2bb310b6f737e3695d323be6c33622dfe100c36ca00993077f49c",
+      "bytes": 9461
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/lv_img_cache.c",
+      "sha256": "da4c953ba6433401ba12f4518cb91cdac27ab8e76df03595f0a2d7a0a116f5e6",
+      "bytes": 6911
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/lv_img_cache.h",
+      "sha256": "62a6f7c9ca83e9150b9395f6e2a8462ba1fd82f4918f7b1eafe4e0f09bc28601",
+      "bytes": 2370
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/lv_img_decoder.c",
+      "sha256": "06f253ec7d8e286275a2cd92adb7555e4184ddfd15348b6aa7c1dc838f68c918",
+      "bytes": 25291
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/lv_img_decoder.h",
+      "sha256": "de286d66e79e0f5d5c1efc91d5d14819325f6d2a22e132ed1374b214b1cdd581",
+      "bytes": 9953
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/arm2d/lv_draw_arm2d.mk",
+      "sha256": "7c5ab95a37ecfbaca3587ea7b3d85bb52656889350eabc9fc689de5c868f08f2",
+      "bytes": 204
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/arm2d/lv_gpu_arm2d.c",
+      "sha256": "3100a3543d2306e16fa3337a0f98488f99da76b486e4025ea79f975cddec0ecc",
+      "bytes": 68458
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/arm2d/lv_gpu_arm2d.h",
+      "sha256": "1917c286c862969f7d7f9e0542e2374b6584997d419af37e6ce15b90b0a12b00",
+      "bytes": 917
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/nxp/lv_draw_nxp.mk",
+      "sha256": "824549fdabaad7c63dcceb97d10d4e3b8e19dc657d5cf64810e34f0bec93c9bf",
+      "bytes": 326
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/nxp/pxp/lv_draw_nxp_pxp.mk",
+      "sha256": "e06b6830dec86dfec06f99fd2bceb5cfbb82fb489d34e89b0a047d02b9a0d3d0",
+      "bytes": 294
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/nxp/pxp/lv_draw_pxp.c",
+      "sha256": "7ea9ab141e84f97d66a942822b6904e5fa170ae35204f8604fd89b8d66e0c1b0",
+      "bytes": 8629
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/nxp/pxp/lv_draw_pxp.h",
+      "sha256": "caef182d78db2f3219197d386c33e9ce410ce0bf4a2c8f9d2447f178c76520c0",
+      "bytes": 2021
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/nxp/pxp/lv_draw_pxp_blend.c",
+      "sha256": "0ca8d73db3552cb2c023d20b4ea672b6ef39f5dbd75491837a88d0345e449d5b",
+      "bytes": 21434
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/nxp/pxp/lv_draw_pxp_blend.h",
+      "sha256": "15e4524dd044513d2f513a57cd62f35560121855362b784946717c3f3ea8b0ff",
+      "bytes": 4102
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/nxp/pxp/lv_gpu_nxp_pxp.c",
+      "sha256": "157ed890201853ddbde8d611280293ed5d5f2b16010e8f728349e4750eb706cd",
+      "bytes": 3799
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/nxp/pxp/lv_gpu_nxp_pxp.h",
+      "sha256": "4579827550bae0d799caa9484a2b24dac9e85b420c84b6468fdedeaba37a50a5",
+      "bytes": 4396
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/nxp/pxp/lv_gpu_nxp_pxp_osa.c",
+      "sha256": "4ed51828655c801a098453c3de5f085a26d98eeda29a169eb4018e0a9f761efb",
+      "bytes": 4398
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/nxp/pxp/lv_gpu_nxp_pxp_osa.h",
+      "sha256": "d493a8215852cc899ca7fbf26d0e4fc1384fa35d2eff9ac85713677d2c7bafe9",
+      "bytes": 2123
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/nxp/vglite/lv_draw_nxp_vglite.mk",
+      "sha256": "589f252d5dd2b8e97b10195270ebe81da7d3b039b5bde660207ef6bceb29bc5f",
+      "bytes": 397
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/nxp/vglite/lv_draw_vglite.c",
+      "sha256": "3d1c8a7629144c39b155b9ebaaffba0107309db6938a8ec051427644a1defac6",
+      "bytes": 18843
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/nxp/vglite/lv_draw_vglite.h",
+      "sha256": "fde2d0e0f7e83018cbe07e61a348864a32a65bd23d701740ef641a40b841168e",
+      "bytes": 2050
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/nxp/vglite/lv_draw_vglite_arc.c",
+      "sha256": "17da9b5ada1c8b199730b509436cb6792e942315600cba71008d9c6bfa884dd1",
+      "bytes": 23313
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/nxp/vglite/lv_draw_vglite_arc.h",
+      "sha256": "6ffea805e831e8b31dcca753b88f95849ac2e18c9e0079144e34cfc9de45bd4e",
+      "bytes": 2568
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/nxp/vglite/lv_draw_vglite_blend.c",
+      "sha256": "9b16f4619c35440cc3e8dea3ddad1ea6b5246ae6eb82e1f18e4c4f4c79cb84b6",
+      "bytes": 23318
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/nxp/vglite/lv_draw_vglite_blend.h",
+      "sha256": "35a79f5279c75a622931139813f91070e7cb90af366d81899e610e3948d3ab75",
+      "bytes": 4195
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/nxp/vglite/lv_draw_vglite_line.c",
+      "sha256": "7fc0847870c79c565a5fb169bb336a12bc013588fdd815ffa72917969d280422",
+      "bytes": 4955
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/nxp/vglite/lv_draw_vglite_line.h",
+      "sha256": "c6c3f43efd17f8c00d9350af0eb78eaba16a5034b8b9e9ea3d2691c370616393",
+      "bytes": 2506
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/nxp/vglite/lv_draw_vglite_rect.c",
+      "sha256": "64c5562e0bb64d7ee5c29749fbd4b467912cd7e523d567a5a21493055fe0c59e",
+      "bytes": 16607
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/nxp/vglite/lv_draw_vglite_rect.h",
+      "sha256": "70ec9222e213e6c3303d8a456d59f52bac127f961edf671a4f673616ab188c98",
+      "bytes": 3138
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/nxp/vglite/lv_vglite_buf.c",
+      "sha256": "1db9c9e944b60670d3b4e44e65189d0bc3b0d3eb62092b846f2d5ce7952d10b8",
+      "bytes": 4244
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/nxp/vglite/lv_vglite_buf.h",
+      "sha256": "2fdd61b8e8a4140cee93ce3b2c40109822bc1d82f70a3b0a32dcb918c703bb72",
+      "bytes": 3209
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/nxp/vglite/lv_vglite_utils.c",
+      "sha256": "0415846f33045d96bb1bb7346a9ac3c35370642483eaf1d98c32651a94a254d2",
+      "bytes": 4733
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/nxp/vglite/lv_vglite_utils.h",
+      "sha256": "5f98791c1bfc7d91ce438e2e61c06b00e62168c57ac305e432460e4ee62eeab6",
+      "bytes": 5153
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/sdl/lv_draw_sdl.c",
+      "sha256": "c06595a02889829d71dfd0383dea0bc934ce3b612df3ef5da3a76613bab7faf1",
+      "bytes": 3587
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/sdl/lv_draw_sdl.h",
+      "sha256": "cda99ef7e511dee4d56a2aa932f21542b5629fa54801ea5948b2ba8e419ad9eb",
+      "bytes": 1792
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/sdl/lv_draw_sdl.mk",
+      "sha256": "f67fdd79df2e2af986b0fcfb207b56bd4f0028c7fc9a6d2063cd2559548ab764",
+      "bytes": 583
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/sdl/lv_draw_sdl_arc.c",
+      "sha256": "6ae1a4bc46c27a551de04b09d9d3c95b64b624258baa1bdd8ee80a488f4c6c0e",
+      "bytes": 8305
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/sdl/lv_draw_sdl_bg.c",
+      "sha256": "7c209e0e25ee7b9dc9c9b4b15dc7c9ffc6e1b5140b07dd6791c48fc654d65233",
+      "bytes": 2998
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/sdl/lv_draw_sdl_composite.c",
+      "sha256": "75810af890465cf6c0f93dcc0a8db805a1a2b1bb0577c7eb321a34a68bd81a0e",
+      "bytes": 10455
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/sdl/lv_draw_sdl_composite.h",
+      "sha256": "d46cd681ce064b29e569c59e0b1e06c8545ba43f0863c192b957abad9de4a9ea",
+      "bytes": 2177
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/sdl/lv_draw_sdl_img.c",
+      "sha256": "85e5ab5b605b11f732800f95dd4ff7e0b35981279aa47ee95c8b7ae23da95094",
+      "bytes": 18985
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/sdl/lv_draw_sdl_img.h",
+      "sha256": "0fbd2acfe0ff47420e51f9b1d802fe88f5786cb2aee410d2b62f6957b5c22dbc",
+      "bytes": 1401
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/sdl/lv_draw_sdl_label.c",
+      "sha256": "af55dc136e2d871b37949fb33dec59ec1f1248f3709958430ace068f9c8fb2ea",
+      "bytes": 5737
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/sdl/lv_draw_sdl_layer.c",
+      "sha256": "8fbd1b3db726c2f7e8ede48f281e424691bd534823687626dd911b8ba2bcbd42",
+      "bytes": 4647
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/sdl/lv_draw_sdl_layer.h",
+      "sha256": "153704339ed7ae363b514182e766cb58eb7f7f70963783eb673d5e73a084ee26",
+      "bytes": 1376
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/sdl/lv_draw_sdl_line.c",
+      "sha256": "c1d213f6ab72e5332b841edca71a352b3ce41b5f67b605923163ecfb9f1205d9",
+      "bytes": 5907
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/sdl/lv_draw_sdl_mask.c",
+      "sha256": "506d2c0eaf5dd3ff2405bf9bcf3f4388f71b47d66f1441395040ec33aa6330f1",
+      "bytes": 2362
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/sdl/lv_draw_sdl_mask.h",
+      "sha256": "9f8b35c39bd20328e76e7d139f4de7c6df957164464a2eace63068fdbf3fc3d2",
+      "bytes": 990
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/sdl/lv_draw_sdl_polygon.c",
+      "sha256": "418414c4cdc259ec66cc0412b112f9d01160484ba2ba50501eb2ac69c9e2fb42",
+      "bytes": 4142
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/sdl/lv_draw_sdl_priv.h",
+      "sha256": "62a7bcceba52ff56ff11d92c1a017f8da6ae8800f17285a7759b3344dd4460e4",
+      "bytes": 1232
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/sdl/lv_draw_sdl_rect.c",
+      "sha256": "04c5807ad896669597dd8328b63b43b3ee6fa236c4e17d77c221c20f0b2288d6",
+      "bytes": 40692
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/sdl/lv_draw_sdl_rect.h",
+      "sha256": "3c9ddcd2d5e5c23c191f0dd64260eb972f9e7d25b5baf4c3f1e2846da9d30aa9",
+      "bytes": 1737
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/sdl/lv_draw_sdl_stack_blur.c",
+      "sha256": "2a865efd7ff84e79a4e49162a9f6deab4f27faab385a16db77a2f5d25236cecd",
+      "bytes": 8235
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/sdl/lv_draw_sdl_stack_blur.h",
+      "sha256": "75cf293a98eb520407a6d99286a54c2e6e7511dba4666a92705f9d4a3f4874e9",
+      "bytes": 765
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/sdl/lv_draw_sdl_texture_cache.c",
+      "sha256": "b8b38122157fb731cd266543d2bee5e7eef66c1bbf7b6b54bbab208db25c1ed6",
+      "bytes": 5594
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/sdl/lv_draw_sdl_texture_cache.h",
+      "sha256": "2c6e2c1c81e623c75f9f23cb19bb7d440773f1c652eb6d62071c6c15b42a566d",
+      "bytes": 2941
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/sdl/lv_draw_sdl_utils.c",
+      "sha256": "346a34d5ab88d28e0c01635e727f317d0640307cb090f2b3c472e2e1c45c6190",
+      "bytes": 4958
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/sdl/lv_draw_sdl_utils.h",
+      "sha256": "d6db836508504bec734855ec540ff40d4f7f0e8b20accc3ddfba76b3b3fd3512",
+      "bytes": 1550
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/sdl/README.md",
+      "sha256": "6c93e541d5ebebf572ae9c5098d53a84573b84393e583b2096d391d6311da2f5",
+      "bytes": 1164
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/stm32_dma2d/lv_draw_stm32_dma2d.mk",
+      "sha256": "71fd7b90bd1aaa27e3fe709f8c279e5a0011f94a0d9ebd70a8b472c9734aed05",
+      "bytes": 228
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/stm32_dma2d/lv_gpu_stm32_dma2d.c",
+      "sha256": "946d28c406e194089ddc015e30883e0eeecbc1010d8295caf4f4a3b4a9e688ef",
+      "bytes": 33438
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/stm32_dma2d/lv_gpu_stm32_dma2d.h",
+      "sha256": "f6fd78e5b33649440f646d7262fd4cf950fcc63fc41cfe05c630d23339a459ec",
+      "bytes": 4673
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/sw/lv_draw_sw.c",
+      "sha256": "0b01c44ecde76b2666c58031ebe7608c52deb8ee479e908fd601491d086227e5",
+      "bytes": 3118
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/sw/lv_draw_sw.h",
+      "sha256": "b6ce2cac1bb4ff7ce9a41a03a6f37075aca3ac73c666be1292732048d602dab3",
+      "bytes": 3688
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/sw/lv_draw_sw.mk",
+      "sha256": "e48edb802420ea352ded29e9aaaaa2fa5d8d4e02c5bacd024902551b711e2708",
+      "bytes": 506
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/sw/lv_draw_sw_arc.c",
+      "sha256": "a7c089db1ba7be5a79953cfb9b4ef7964ef8e4165ca378a77d547d0da247bc74",
+      "bytes": 21108
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/sw/lv_draw_sw_blend.c",
+      "sha256": "86e39aab903cbdd28621fef5238b4a38245683a02f0686ebfe225201208555c0",
+      "bytes": 37719
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/sw/lv_draw_sw_blend.h",
+      "sha256": "a2e0867d595f02eb26a26a3d1185a94fe52bfe9a2410fd040ee89033816a1c51",
+      "bytes": 2067
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/sw/lv_draw_sw_dither.c",
+      "sha256": "67547413331b5a94a80ab7abc095a96bac07b7147540e062c26757e3fa7b710b",
+      "bytes": 9543
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/sw/lv_draw_sw_dither.h",
+      "sha256": "34952ed2c1152a7b5e9b3f7cadae406b0aedb679b6f11abfd3dc5c2015d3896e",
+      "bytes": 1932
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/sw/lv_draw_sw_gradient.c",
+      "sha256": "71ec677b2c6c47c81b59e8e53ed592da74c4aa7ffcf187da3b7fcde996153543",
+      "bytes": 10908
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/sw/lv_draw_sw_gradient.h",
+      "sha256": "44c69774d9cd91a0377308e456d38ed4cd71936eb20cb48deff58f6c20fb6ff2",
+      "bytes": 3596
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/sw/lv_draw_sw_img.c",
+      "sha256": "db5765f5969544e80b5fe0d27adb25096a63641f66d9f9d27acdf371527250ca",
+      "bytes": 11243
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/sw/lv_draw_sw_layer.c",
+      "sha256": "b84134d097aab0a5d48c4b2b3a07529ec00d69e54ccace072b20725e81116873",
+      "bytes": 5644
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/sw/lv_draw_sw_letter.c",
+      "sha256": "9f827bfabbd5181bbf7070fad594b753238b6ab492972707f24c1d1fc76eeda5",
+      "bytes": 21065
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/sw/lv_draw_sw_line.c",
+      "sha256": "e28f572f16bf56ead672519840a1778026ff6a5a079fb7c0c51b2097ed9458b9",
+      "bytes": 15559
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/sw/lv_draw_sw_polygon.c",
+      "sha256": "d5f82e860983c33fd1fa85f8fc5748f3dd860170cee105a57e1e28360e84600f",
+      "bytes": 6165
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/sw/lv_draw_sw_rect.c",
+      "sha256": "9c607274bab09d4d409fb0f7aefce70e88c53fa1195d50b35376f40210083608",
+      "bytes": 53705
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/sw/lv_draw_sw_transform.c",
+      "sha256": "25284aac65cb4b43af2851aa153a9b1530d0bde8d7486b47d7096e599b3f4585",
+      "bytes": 17627
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/swm341_dma2d/lv_draw_swm341_dma2d.mk",
+      "sha256": "331ff1ff6500ed0f9c0df14a6574504d7585146327a601269a65e4f28e0ce832",
+      "bytes": 232
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/swm341_dma2d/lv_gpu_swm341_dma2d.c",
+      "sha256": "cfe9306e76e11bd74edf189c9422c5bf71c5ff90d8216acff669070d11ceb00d",
+      "bytes": 8355
+    },
+    {
+      "path": "ThirdParty/LVGL/src/draw/swm341_dma2d/lv_gpu_swm341_dma2d.h",
+      "sha256": "19c718c6c3fc9efa2d445976a76dbecffd8867fbe126298c7d3f150c5d098177",
+      "bytes": 1371
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/lv_extra.c",
+      "sha256": "f4d6220b0b331f3889dff5d570fd5958985290707ef109298596dc2d7294330c",
+      "bytes": 1423
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/lv_extra.h",
+      "sha256": "080683f4a3a538f42f61d4cb8725f4d9515ed08a7d1314c3be63dbad355dede4",
+      "bytes": 730
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/lv_extra.mk",
+      "sha256": "31d2ba8f903920a66fcf81b52f2e97580e891aaa0feb97b14b19f2fb9c5c71bf",
+      "bytes": 76
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/README.md",
+      "sha256": "4a401c00ee7950ceca84a781799cbc3d31a79cf4646c7bdf03e8d389f1ac52ff",
+      "bytes": 1999
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/layouts/lv_layouts.h",
+      "sha256": "40ddc25a10a4bed4109f56135b56b68feccc177a78342bf7f8fee0aaa5b3c804",
+      "bytes": 708
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/layouts/flex/lv_flex.c",
+      "sha256": "9ee93227b1b7fc21b87ce03828ce4a75a9e3d88d624afcee6d09659710538ea3",
+      "bytes": 22002
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/layouts/flex/lv_flex.h",
+      "sha256": "defd8f8803a7817942ad59b83dca2371d659316e275cf0b6c5fc31df6ae72db6",
+      "bytes": 5333
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/layouts/grid/lv_grid.c",
+      "sha256": "f8c1e2d467e3bb77f5e15b9329c8814162d6d89787d9c0ee3babf2c87025a871",
+      "bytes": 25299
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/layouts/grid/lv_grid.h",
+      "sha256": "1ed694b99f753795e9a590b6446440ececbc7b04a69f9513b8eedccbd1ad8428",
+      "bytes": 7185
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/libs/lv_libs.h",
+      "sha256": "eeb8519e9838af5a3139633b9249345ba00b4484eb4608e3480a9b215437fc1c",
+      "bytes": 757
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/libs/bmp/lv_bmp.c",
+      "sha256": "bfbb967b8ff661dcdd27251f6d42943bd02475a29663e99bcc74a6be21fc04e6",
+      "bytes": 7620
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/libs/bmp/lv_bmp.h",
+      "sha256": "8356654bae055bea9ab4b8ef0408aa93bcae4423fc585029dd2ff50a887e2154",
+      "bytes": 604
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/libs/ffmpeg/lv_ffmpeg.c",
+      "sha256": "41be65484d85f87053c0c31e51082973e99e51dc39b210637547b66377a05d26",
+      "bytes": 25804
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/libs/ffmpeg/lv_ffmpeg.h",
+      "sha256": "a0e6972d63deefb35ff309dbfebc27a6a12c3329c19c9f5f9f4968f78bf7d149",
+      "bytes": 2268
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/libs/freetype/arial.ttf",
+      "sha256": "82afb35eda3a52edb10106bcc04af93646384421ded538d38792c1444d816022",
+      "bytes": 311636
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/libs/freetype/lv_freetype.c",
+      "sha256": "d6787432256d425bd2d2db12ab64b364deaa37d965bb89026435ecb07abea971",
+      "bytes": 20144
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/libs/freetype/lv_freetype.h",
+      "sha256": "b3426c118996f1567abc652c1f2ce4d9ac225415c6dbc2eab0115afd8a6386e8",
+      "bytes": 2110
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/libs/fsdrv/lv_fsdrv.h",
+      "sha256": "ca7c59595125cca1dc1b3a34b13d61e46eabd09ecef91bb123784ca379e52cee",
+      "bytes": 811
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/libs/fsdrv/lv_fs_fatfs.c",
+      "sha256": "b9ce0ee2c0ff22c8dec159c805d44a44929b42ab251eba30ad429719780134bf",
+      "bytes": 8569
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/libs/fsdrv/lv_fs_posix.c",
+      "sha256": "07824f65131541bb04e6a0a2b9e37824ac3f515b7db873be2b31fd38661e9e6e",
+      "bytes": 9501
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/libs/fsdrv/lv_fs_stdio.c",
+      "sha256": "ecd2347a73650b3bc144734dabc8e3d037cf80134853b14bd0f70c472343b8ea",
+      "bytes": 9991
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/libs/fsdrv/lv_fs_win32.c",
+      "sha256": "c9d088f495841cd52861ad563867723761b8375986e1ffbf192a274c6587d321",
+      "bytes": 13916
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/libs/gif/gifdec.c",
+      "sha256": "79a6e6db19855b86394b5d44a98208f834aa8713b0ea7f3a1cc89c88936a54e6",
+      "bytes": 19049
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/libs/gif/gifdec.h",
+      "sha256": "3cea320ff7ef0a2d3f4c380e2bf3d2457b27aac00d6f28b7446ba5e42da26311",
+      "bytes": 1261
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/libs/gif/lv_gif.c",
+      "sha256": "42e40dd959546bd6ffc0a626e14b3e84fc373f1f8bc9adecc90896fd24f52c27",
+      "bytes": 3836
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/libs/gif/lv_gif.h",
+      "sha256": "3a03cc3b17e8874b7cc76054e8bc7d6d7f6ac89df02ee85db800cd6dc9463a91",
+      "bytes": 910
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/libs/png/lodepng.c",
+      "sha256": "30e81965693f904bf02ffc8a4f000632d8d59bffec0c88e52090ad85534daf2f",
+      "bytes": 263650
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/libs/png/lodepng.h",
+      "sha256": "35d980fde4725566bda493e9e358588b96e27ad17b768b2b4f8c3345c0e2dd24",
+      "bytes": 95629
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/libs/png/lv_png.c",
+      "sha256": "a856448b68c3ccf753689710a491500c55b6f9aa6056028d22bbe399337d2872",
+      "bytes": 8729
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/libs/png/lv_png.h",
+      "sha256": "b1462d8d3733e56f6a5563fbad4bec3eeedd2fec8c8307361cb1b79a32d1245e",
+      "bytes": 659
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/libs/qrcode/lv_qrcode.c",
+      "sha256": "0072fc8659d08b305621c41eafdb619cf3ebedb741a61826e8720fc61f091e71",
+      "bytes": 6368
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/libs/qrcode/lv_qrcode.h",
+      "sha256": "0691418fc476fd815dac61f2194d6a9cce9db95b6fa0d57828e4319884d263a5",
+      "bytes": 1529
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/libs/qrcode/qrcodegen.c",
+      "sha256": "0e3e1ddf6d0292cc64debd8f8c27714cb9b5ed6f7c949c550182b3b795015998",
+      "bytes": 40821
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/libs/qrcode/qrcodegen.h",
+      "sha256": "aae0f724eda6c4dec74804b66f35d03d256f25e19cdb1411db94398754dd466c",
+      "bytes": 14451
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/libs/rlottie/lv_rlottie.c",
+      "sha256": "f222fd9c248699d8fa3a1a5147b50650482c7369af14ead7190cbdc836d393ab",
+      "bytes": 8984
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/libs/rlottie/lv_rlottie.h",
+      "sha256": "97411dd1108d2cd293d024338497ea8fb48841131ddcfb56ec16d424831ecfe6",
+      "bytes": 1762
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/libs/sjpg/lv_sjpg.c",
+      "sha256": "38ac78e34755c284a540b41874bfdb320adab84bcadd2683b390443e2f02fefa",
+      "bytes": 33092
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/libs/sjpg/lv_sjpg.h",
+      "sha256": "b0806c7f350bca0a313f40b23ef48557086ab634ae4ec68b487f013f23c5da49",
+      "bytes": 568
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/libs/sjpg/tjpgd.c",
+      "sha256": "a7f81e1292919d2055afad873afd878a6114fc73ee54feafbea2498045cbe30a",
+      "bytes": 43134
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/libs/sjpg/tjpgd.h",
+      "sha256": "4ca94b17864633b93cf21b1ab7585b484f5979ba4a6299cff7fa64f7322e9a77",
+      "bytes": 3345
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/libs/sjpg/tjpgdcnf.h",
+      "sha256": "59d5a581fd37b195eef562cc0599ee2d253b146dbef0b3cbccf897b7c560775b",
+      "bytes": 845
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/others/lv_others.h",
+      "sha256": "c522dadef814b8b6ce02f36bd8bd0a4bbeff54dc2b5f88f7ed4700289a4a7e9f",
+      "bytes": 730
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/others/fragment/lv_fragment.c",
+      "sha256": "74122af380487b3010bae82057e191324b379ad87372ecb594e228e57801967a",
+      "bytes": 3972
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/others/fragment/lv_fragment.h",
+      "sha256": "71d03ad89f4b244ee23ec9eb46428b6711c52b142ef7dbd1419869d19a47951a",
+      "bytes": 9351
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/others/fragment/lv_fragment_manager.c",
+      "sha256": "e95d08e3e0a9433153d22d959d8f66bc8fa9e48cb438af1ea0ca980412608fd3",
+      "bytes": 8463
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/others/fragment/README.md",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/others/gridnav/lv_gridnav.c",
+      "sha256": "eeff92c5f0f79263954ac5397a67521f66372369e431981b16c874c15e6433a1",
+      "bytes": 13625
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/others/gridnav/lv_gridnav.h",
+      "sha256": "02b71a9d23ee3b01382b879310fbfff4bdfa8db27fb97548b7eaa7acbae14a26",
+      "bytes": 2943
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/others/ime/lv_ime_pinyin.c",
+      "sha256": "9b572114a513ebc876164d43e30b1d79bca4707ce91a9d4febae357dd6a881df",
+      "bytes": 39315
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/others/ime/lv_ime_pinyin.h",
+      "sha256": "3f80e68a3485b08fdd66b779c988767d2810992d0b618556a6529df5d67ec294",
+      "bytes": 3763
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/others/imgfont/lv_imgfont.c",
+      "sha256": "5aa882a7043fbe4e3415bffbd1ccf284544eb76aee16381d03308bd52223180c",
+      "bytes": 3242
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/others/imgfont/lv_imgfont.h",
+      "sha256": "902b04d0fad3a2caa8b0b60bf4827afa1ae3712273f38b696fbc3384318601d6",
+      "bytes": 1271
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/others/monkey/lv_monkey.c",
+      "sha256": "33ba8f015b70d65d9220b2bde913870567b097077cd34c14801d3e6429c48308",
+      "bytes": 4805
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/others/monkey/lv_monkey.h",
+      "sha256": "9d43c46ed15f4d867da5ba4b1896a245e33701d3190aa801d673ee7c077dedea",
+      "bytes": 2407
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/others/msg/lv_msg.c",
+      "sha256": "e0ba67531a7b62b093f2f7a7921301b89ba59086aef9a89b6ada05bc0b2352b7",
+      "bytes": 4163
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/others/msg/lv_msg.h",
+      "sha256": "3c227d6004650ef7effe436073294dbc9df3c3db9a2c460c2b1d7f3e3af7ea6d",
+      "bytes": 4218
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/others/snapshot/lv_snapshot.c",
+      "sha256": "4707d03e7bd78d58134143b1183ab0efd51712698b48e211bf9e00e4d291da28",
+      "bytes": 5668
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/others/snapshot/lv_snapshot.h",
+      "sha256": "baf03068e2eb3016b41d2e6e1f87750865473553d19c8e9f293b3d3bda56c998",
+      "bytes": 2022
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/themes/lv_themes.h",
+      "sha256": "816cc45e064bc5b828b1f97a2be8b04558c7b2fd44bd243b6b9a29cc74bc3ec3",
+      "bytes": 617
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/themes/basic/lv_theme_basic.c",
+      "sha256": "d32abf10a164c13f9e3610f26024d9b7cbbeb73468726f3855e0c7b3ddd94d76",
+      "bytes": 13261
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/themes/basic/lv_theme_basic.h",
+      "sha256": "22324fd976d2f7cdce7eaf013d6aecd3b64411880d3fec06de5141fac9156ab2",
+      "bytes": 934
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/themes/default/lv_theme_default.c",
+      "sha256": "615e6c961814a7aa93fd45333a9c1eac9d921e3eff3a73344755495d2fdc8d50",
+      "bytes": 49296
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/themes/default/lv_theme_default.h",
+      "sha256": "0a37f03ce292fb41a6d9494ac08533fe96c92d896990bb5d924b1f1fae645a76",
+      "bytes": 1326
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/themes/mono/lv_theme_mono.c",
+      "sha256": "a0346d163a48f28e66be72e118c05fe9cd9f692ec01190740005443e4882d24e",
+      "bytes": 18632
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/themes/mono/lv_theme_mono.h",
+      "sha256": "a60ad7fe77b385c303c97b99a2b88c54624cac82e73bf59ad337a3a3f0f730bc",
+      "bytes": 1079
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/widgets/lv_widgets.h",
+      "sha256": "c43f5f1e085f572b7c11f2f9a061e5fc1a19614e82f7999469d7b4f1e5005634",
+      "bytes": 1124
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/widgets/animimg/lv_animimg.c",
+      "sha256": "1868187f621163969c5c508d5b08a92f17cacaf25460208d29540ceaad39be98",
+      "bytes": 3439
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/widgets/animimg/lv_animimg.h",
+      "sha256": "f41fd2d0913bb7843b8b0d1cdf640257b2a54f7d4dd593e8fa0a551d3efbb32d",
+      "bytes": 2128
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/widgets/calendar/lv_calendar.c",
+      "sha256": "3c5a838d4a2dcfe5050e87ce5d3c01378768d833cd6f8c74d77c6ef4bfafa99d",
+      "bytes": 12553
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/widgets/calendar/lv_calendar.h",
+      "sha256": "3712e3e3cbf79775d7bde60c68221f1be529c943ecf70a35f7108d0504735a18",
+      "bytes": 4685
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/widgets/calendar/lv_calendar_header_arrow.c",
+      "sha256": "44f67da3a84e8521d893768c853cb8ccd02ccd32893171bdd50f0c74d66451d1",
+      "bytes": 4219
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/widgets/calendar/lv_calendar_header_arrow.h",
+      "sha256": "bd131ba8a4660c2a07b87342625beb09c183f3f8e5956dea849ccc60113cf0dd",
+      "bytes": 976
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/widgets/calendar/lv_calendar_header_dropdown.c",
+      "sha256": "fdeb86557a32d0cd02542932c012e28d613c7ed7a731e5870e9aa8a3c59bfd27",
+      "bytes": 4544
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/widgets/calendar/lv_calendar_header_dropdown.h",
+      "sha256": "ec7826b7a5b32e14bc88d7f5a73d7f0860b883f5fcf6c9bd40fd4816aefdf3cf",
+      "bytes": 997
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/widgets/chart/lv_chart.c",
+      "sha256": "bace0971f630dd35b0e472c5170d0953696b7365c1ced05ec470004aab5ac152",
+      "bytes": 62245
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/widgets/chart/lv_chart.h",
+      "sha256": "01487ccc4fc96558cfff24efaf3c3eae422e94af6f1e9265e16f5d9d5351734d",
+      "bytes": 15785
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/widgets/colorwheel/lv_colorwheel.c",
+      "sha256": "800951c7e0f9bab7b5eae92287c665dca42a7905e5f62bd7a150a9586f3d8916",
+      "bytes": 23547
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/widgets/colorwheel/lv_colorwheel.h",
+      "sha256": "8c4903901d0fe2231ad3bbdb6785d87eef9e84826a1d6bddeff7d5cb9d0fcb26",
+      "bytes": 3385
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/widgets/imgbtn/lv_imgbtn.c",
+      "sha256": "7fddfe04f2741e40e7a766fb40349c3d7687f812295b308317d8820fa201b0fe",
+      "bytes": 12249
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/widgets/imgbtn/lv_imgbtn.h",
+      "sha256": "96a59a07e7e1f194f96c4f8ea1fe0d93ccb2636311612e3977445e9b05c4d2c1",
+      "bytes": 3741
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/widgets/keyboard/lv_keyboard.c",
+      "sha256": "59e0c05e706c709c5cbf120021000304943dfc9dad1ba123499a370b15854de1",
+      "bytes": 16031
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/widgets/keyboard/lv_keyboard.h",
+      "sha256": "fc63985a37a611065d51fc523b688aafe5a725acddaf195c7980fb53108e7947",
+      "bytes": 5159
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/widgets/led/lv_led.c",
+      "sha256": "7a7c2ce1a47f647e844525507e911f833715c54e46188d77b4d54fda862745ec",
+      "bytes": 6934
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/widgets/led/lv_led.h",
+      "sha256": "d4394e6cdca8ad884fa6e965969482bb5954977ce92657a0e79f31dfd13b2640",
+      "bytes": 2316
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/widgets/list/lv_list.c",
+      "sha256": "88f6a9ba599a29e8b4ae854876f307974059769b40508679825d0b1278d0a144",
+      "bytes": 2758
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/widgets/list/lv_list.h",
+      "sha256": "bc4d9ab84c9b1326775461e68ce575c1a4c1199ec4eed2e44ff5d25d228d696a",
+      "bytes": 1021
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/widgets/menu/lv_menu.c",
+      "sha256": "170e787493a2161265bad6a9b753b6d5f7a751800b550a80b88f3a1aaada6d56",
+      "bytes": 24321
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/widgets/menu/lv_menu.h",
+      "sha256": "4a54f55e99ddd59ff5e22a0c997cc30723f0fe2911d2f538450eb72b49f7c94f",
+      "bytes": 6451
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/widgets/meter/lv_meter.c",
+      "sha256": "669987634ea1ab0bb9e3486ac1e93d2f70e734bb476fdf57d82a140fcf7b3d2b",
+      "bytes": 26436
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/widgets/meter/lv_meter.h",
+      "sha256": "3c1a72380f0ebced724a6e54523ce4612a371b2c253d762424b5917541fc699b",
+      "bytes": 8602
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/widgets/msgbox/lv_msgbox.c",
+      "sha256": "002b5608e3d8343967b254908588c98a49e208409c8f502a2486015dc2e55145",
+      "bytes": 6330
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/widgets/msgbox/lv_msgbox.h",
+      "sha256": "a50dda137cbcd84b7a34d86fa00a84c0a9b85afc17c553cf6472dc2310715528",
+      "bytes": 2376
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/widgets/span/lv_span.c",
+      "sha256": "36f4e3907ea6d1add7c2b36bb02fe585703861edfd0940ed382e16819777f3d1",
+      "bytes": 34209
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/widgets/span/lv_span.h",
+      "sha256": "b487760c1d7f03817dc3195a8e075b74cacd70362d43e5d625b6cae6ab8b18d8",
+      "bytes": 6594
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/widgets/spinbox/lv_spinbox.c",
+      "sha256": "d76402fea8042074436d894b5dea58aaac51146ef1a44d3670063cd5e31afa86",
+      "bytes": 14848
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/widgets/spinbox/lv_spinbox.h",
+      "sha256": "803320448674253779bfb5930f81f9289bfbe41d00572e0724ca8054ceb7c659",
+      "bytes": 4702
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/widgets/spinner/lv_spinner.c",
+      "sha256": "b8942ce40323417b972b6c2413eae4395144b115d79efff3f30df14257f4c40e",
+      "bytes": 2423
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/widgets/spinner/lv_spinner.h",
+      "sha256": "978fa12fa473abc96456de30bcf3564adf9fad691fea1d86a8ec0d044c9a1930",
+      "bytes": 860
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/widgets/tabview/lv_tabview.c",
+      "sha256": "8f7da51dbf5a2bdebef2a572fbd5464f2d31c0cbe1d305af1601cfb3fd8f3ffe",
+      "bytes": 10606
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/widgets/tabview/lv_tabview.h",
+      "sha256": "2c0ceba0c83509206b880c828e98d3ec013b0eac8f24dd53d605c9dd7f8847af",
+      "bytes": 1243
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/widgets/tileview/lv_tileview.c",
+      "sha256": "4308638c69852ab22f7a5e18537e79014add33ae905c941039e9649f067ac47d",
+      "bytes": 5875
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/widgets/tileview/lv_tileview.h",
+      "sha256": "d8d5a711989a89b0faa07f574f45180b3f9dfe0460b9ceafe6ece66f86cb3554",
+      "bytes": 1471
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/widgets/win/lv_win.c",
+      "sha256": "9c4225fdc7d1a9e3d79381f36438e6777722bedcd6859be00bd55d45f0ca6a22",
+      "bytes": 2723
+    },
+    {
+      "path": "ThirdParty/LVGL/src/extra/widgets/win/lv_win.h",
+      "sha256": "142ec2ade120cf74cd3acb39cc7d7f3136b31845282f88bb8e23a793ca75cccb",
+      "bytes": 928
+    },
+    {
+      "path": "ThirdParty/LVGL/src/font/korean.ttf",
+      "sha256": "bc842cc04c1718ef4e7da648c43efbed53b95ec4952c4b43b8146c7b1ea7cecf",
+      "bytes": 3371440
+    },
+    {
+      "path": "ThirdParty/LVGL/src/font/lv_font.c",
+      "sha256": "5289eb2923c4f7a947b2d8a9fb7a7398f9acd01ebbd2297e048cb1dd39d2a20e",
+      "bytes": 3549
+    },
+    {
+      "path": "ThirdParty/LVGL/src/font/lv_font.h",
+      "sha256": "1c29529613fc27d8b72d21016b1298ff828ea098069319beb60cb3c6ed90a982",
+      "bytes": 6690
+    },
+    {
+      "path": "ThirdParty/LVGL/src/font/lv_font.mk",
+      "sha256": "350ff0e74e814cc6a12759f94741fa8aad50629e72ad8d9707c156f4d67acfd1",
+      "bytes": 1144
+    },
+    {
+      "path": "ThirdParty/LVGL/src/font/lv_font_dejavu_16_persian_hebrew.c",
+      "sha256": "e998f7695fb85d6a6e69f76a3bb441419a6228b620f283ba28f45ae9b47574c8",
+      "bytes": 288087
+    },
+    {
+      "path": "ThirdParty/LVGL/src/font/lv_font_fmt_txt.c",
+      "sha256": "d4276c92548685148bde83073ec02423aa6724882be3243e4027b8a8a4c0be94",
+      "bytes": 18278
+    },
+    {
+      "path": "ThirdParty/LVGL/src/font/lv_font_fmt_txt.h",
+      "sha256": "da8a92d80c1aec21330efb5cbc8b2ca7576436fb7bb5c139ce6d3bbe8879d4e5",
+      "bytes": 7829
+    },
+    {
+      "path": "ThirdParty/LVGL/src/font/lv_font_loader.c",
+      "sha256": "6d4f12094fa8cf93971e58f69ce4d11e90071c45cd5293c127e3bcbbbd222b09",
+      "bytes": 21365
+    },
+    {
+      "path": "ThirdParty/LVGL/src/font/lv_font_loader.h",
+      "sha256": "96fa281420d31e2ffcf04218311716cb1139e41b0bf75c3c930e183fb93f4362",
+      "bytes": 620
+    },
+    {
+      "path": "ThirdParty/LVGL/src/font/lv_font_montserrat_10.c",
+      "sha256": "25be76110812574b73f90139453aad191e60694218b984371b4035a58068f237",
+      "bytes": 63254
+    },
+    {
+      "path": "ThirdParty/LVGL/src/font/lv_font_montserrat_12.c",
+      "sha256": "557b0fed8300968e7c936119abc7e0243fcf8f991a20c9981eaf25496f0a8403",
+      "bytes": 76309
+    },
+    {
+      "path": "ThirdParty/LVGL/src/font/lv_font_montserrat_12_subpx.c",
+      "sha256": "29d4a35dccb3f8f066c26f715b830a0b111e2ca8e4c2501aa73217ceb4680679",
+      "bytes": 170393
+    },
+    {
+      "path": "ThirdParty/LVGL/src/font/lv_font_montserrat_14.c",
+      "sha256": "cb0e6923dd76cceecdb655135f0d2f85e5a978571226149640bf30135bce8d28",
+      "bytes": 89585
+    },
+    {
+      "path": "ThirdParty/LVGL/src/font/lv_font_montserrat_16.c",
+      "sha256": "ff16a58b4a20150ed4b606b84e2a17aa7c1e5b2717e811cd616ce416de9fa858",
+      "bytes": 103265
+    },
+    {
+      "path": "ThirdParty/LVGL/src/font/lv_font_montserrat_18.c",
+      "sha256": "c04fce7a9bfb23f7a5a5d2efade30aac9c3d07c8f6153637f8914e6f33d29bc5",
+      "bytes": 122486
+    },
+    {
+      "path": "ThirdParty/LVGL/src/font/lv_font_montserrat_20.c",
+      "sha256": "1bc2011c66d2c4e1bdff90e5d1489f7155e2b8eaaf47a7578f53ea854e8afeac",
+      "bytes": 139236
+    },
+    {
+      "path": "ThirdParty/LVGL/src/font/lv_font_montserrat_22.c",
+      "sha256": "1389038eacafd11e2675442c9222164a585ead72f24caa87b8eaeba464bbd5fc",
+      "bytes": 161327
+    },
+    {
+      "path": "ThirdParty/LVGL/src/font/lv_font_montserrat_24.c",
+      "sha256": "fe8888e35e750a15114438987b895f18903263db855129b6946e7b86e1f28a69",
+      "bytes": 181148
+    },
+    {
+      "path": "ThirdParty/LVGL/src/font/lv_font_montserrat_26.c",
+      "sha256": "a25fc90d597e3ed6d8de2c98d49f6f363dcf858f5181986f07835a257c55ce62",
+      "bytes": 206779
+    },
+    {
+      "path": "ThirdParty/LVGL/src/font/lv_font_montserrat_28.c",
+      "sha256": "c963a5d3f55ed415b2d991f8ea4766797f98692f9253db3d079caf34bc1a661e",
+      "bytes": 233169
+    },
+    {
+      "path": "ThirdParty/LVGL/src/font/lv_font_montserrat_28_compressed.c",
+      "sha256": "33f2ce495d6b0a7a514f2e519d093d758360a7116eb27f657a3b3509acf6c902",
+      "bytes": 145238
+    },
+    {
+      "path": "ThirdParty/LVGL/src/font/lv_font_montserrat_30.c",
+      "sha256": "de638aefbe31d64aaa8d73fceb35cd503eb0932fcb5b930d3600a0c2de5f505f",
+      "bytes": 261314
+    },
+    {
+      "path": "ThirdParty/LVGL/src/font/lv_font_montserrat_32.c",
+      "sha256": "bb3d1ba49129110c838e5b558f63d68fa704e4cef872a734964f05b270c44b49",
+      "bytes": 284922
+    },
+    {
+      "path": "ThirdParty/LVGL/src/font/lv_font_montserrat_34.c",
+      "sha256": "be1d5853edc528d6ce4a75bf469d3b3fb6126cfdd2273b6204a389e1c82cda86",
+      "bytes": 323644
+    },
+    {
+      "path": "ThirdParty/LVGL/src/font/lv_font_montserrat_36.c",
+      "sha256": "129425aba2279ec9fde18888857fd8d2313b34673a093acaeb6ece99c997f409",
+      "bytes": 354709
+    },
+    {
+      "path": "ThirdParty/LVGL/src/font/lv_font_montserrat_38.c",
+      "sha256": "51ad5bd74f98f80bcc67be17fb5521182a73041cd8cf8b402dd74b3464de0c5d",
+      "bytes": 390454
+    },
+    {
+      "path": "ThirdParty/LVGL/src/font/lv_font_montserrat_40.c",
+      "sha256": "6b3217c7553777accc08cf647113f928cedec4e69921d3ebafd26433bde3c9f5",
+      "bytes": 431821
+    },
+    {
+      "path": "ThirdParty/LVGL/src/font/lv_font_montserrat_42.c",
+      "sha256": "9f8f8029c27c07dd4d663d3889b37af4701930106993e02769cb91ca1a037dc7",
+      "bytes": 472549
+    },
+    {
+      "path": "ThirdParty/LVGL/src/font/lv_font_montserrat_44.c",
+      "sha256": "0d6907dc214a138582014c256b1cfc14dc0bde4a28e98c755a4bd09c5538b408",
+      "bytes": 511428
+    },
+    {
+      "path": "ThirdParty/LVGL/src/font/lv_font_montserrat_46.c",
+      "sha256": "1c950d740a6b8210256c5fecfbbaa69038ca905db1e7fa6c15ac9a262de3f7ce",
+      "bytes": 557768
+    },
+    {
+      "path": "ThirdParty/LVGL/src/font/lv_font_montserrat_48.c",
+      "sha256": "d0611a239c482f48d024dfa3436606a7c1d0a3da2f5bd1b864a1f70d76c59e1a",
+      "bytes": 591426
+    },
+    {
+      "path": "ThirdParty/LVGL/src/font/lv_font_montserrat_8.c",
+      "sha256": "dbd4759b18fe7f4ebf6d40ccca5bbd1b7eb87d006656757706812ad688ae7470",
+      "bytes": 53060
+    },
+    {
+      "path": "ThirdParty/LVGL/src/font/lv_font_simsun_16_cjk.c",
+      "sha256": "3201cd38346858e018546b800f80219f7d3b3c7baed0c1f119c6d0ff129f9dde",
+      "bytes": 1085210
+    },
+    {
+      "path": "ThirdParty/LVGL/src/font/lv_font_unscii_16.c",
+      "sha256": "09b133b9a1404bd7b3a3ce7d7d512dac116acc60bd701a52207e6bd03ae90282",
+      "bytes": 24505
+    },
+    {
+      "path": "ThirdParty/LVGL/src/font/lv_font_unscii_8.c",
+      "sha256": "0f5a9b6131ffed26f42099ced657cc3f619ea66e2f958ca54673f97e0e71cf0e",
+      "bytes": 16653
+    },
+    {
+      "path": "ThirdParty/LVGL/src/font/lv_symbol_def.h",
+      "sha256": "d10acb9c207210e0a08ecac816f77b8d55ab43ea9a0c5e3f08a15a93b969a204",
+      "bytes": 9428
+    },
+    {
+      "path": "ThirdParty/LVGL/src/hal/lv_hal.h",
+      "sha256": "231945a3c4ba8a6b94960d993a50912f39efe5ae6e892bfe2671f180fc021462",
+      "bytes": 1003
+    },
+    {
+      "path": "ThirdParty/LVGL/src/hal/lv_hal.mk",
+      "sha256": "eff6f3bf7bea05c20deace70258cd579752961353d6456ff2aa18f61b1268e50",
+      "bytes": 229
+    },
+    {
+      "path": "ThirdParty/LVGL/src/hal/lv_hal_disp.c",
+      "sha256": "67a968dc9c8e6b333b4fe834228a5bf635ccba0340b3e7d061186ac7efed3888",
+      "bytes": 23085
+    },
+    {
+      "path": "ThirdParty/LVGL/src/hal/lv_hal_disp.h",
+      "sha256": "de9737d21f28a2d77d2cd8a48748730853b78c96f837d8d4cd9c624729f6d2ee",
+      "bytes": 13757
+    },
+    {
+      "path": "ThirdParty/LVGL/src/hal/lv_hal_indev.c",
+      "sha256": "1cacaaf4933e0777ef8ef71578dc6680b4f7bea129cd3823224da99d609ac99d",
+      "bytes": 5856
+    },
+    {
+      "path": "ThirdParty/LVGL/src/hal/lv_hal_indev.h",
+      "sha256": "5a36aaef7b6be5f8f4f70fd8ccfcd47334780e5f122c320bb938cb81e1b7eedc",
+      "bytes": 7754
+    },
+    {
+      "path": "ThirdParty/LVGL/src/hal/lv_hal_tick.c",
+      "sha256": "5816cede74b0c84fd7f8d1c6e7cf3ecf09a85031555dbf22bf0831f0a9dbf406",
+      "bytes": 2373
+    },
+    {
+      "path": "ThirdParty/LVGL/src/hal/lv_hal_tick.h",
+      "sha256": "b0010172d82131dafbd973c456ce73c1f8dac24bef584eac3f738a69dda6270b",
+      "bytes": 1347
+    },
+    {
+      "path": "ThirdParty/LVGL/src/misc/lv_anim.c",
+      "sha256": "55e18ea1f25429cd178cd7a8366cc860d871440d515892da58f6ce72a2c67bf2",
+      "bytes": 13493
+    },
+    {
+      "path": "ThirdParty/LVGL/src/misc/lv_anim.h",
+      "sha256": "7335cc0563f191bcf07f6a5211c4ed65cf6102c6062e1d175088fe1453e87b4d",
+      "bytes": 16039
+    },
+    {
+      "path": "ThirdParty/LVGL/src/misc/lv_anim_timeline.c",
+      "sha256": "b32a4817ed58834373d8b1f4da6710d8156702e95b6a3121e2b793074d93fbc5",
+      "bytes": 4752
+    },
+    {
+      "path": "ThirdParty/LVGL/src/misc/lv_anim_timeline.h",
+      "sha256": "4efd064cc64bd1b49a697719e6804250b93f22f45b2f8afb0e9ca76b7176a5f6",
+      "bytes": 2615
+    },
+    {
+      "path": "ThirdParty/LVGL/src/misc/lv_area.c",
+      "sha256": "d39e0a7f88c26c4cb2f4ef5b46ebdb382a9cd8d3dfe428d2dd2cda0e31610b79",
+      "bytes": 15601
+    },
+    {
+      "path": "ThirdParty/LVGL/src/misc/lv_area.h",
+      "sha256": "1494d7410047438f9632e9ab8c70176aedefa3668737c3ef71546ba1161b39e9",
+      "bytes": 8339
+    },
+    {
+      "path": "ThirdParty/LVGL/src/misc/lv_assert.h",
+      "sha256": "db8794dc8de027f256895d25b900cc920e92552d5f073b47111aadcac2015e52",
+      "bytes": 2017
+    },
+    {
+      "path": "ThirdParty/LVGL/src/misc/lv_async.c",
+      "sha256": "7d10fbeb87cb8918a6db488675f5ececb570794ee8dfc7e1bdc2e0e91aecf552",
+      "bytes": 2261
+    },
+    {
+      "path": "ThirdParty/LVGL/src/misc/lv_async.h",
+      "sha256": "fd2de00ca9b113d487ba291fa0870c2f9cc09017c0c5431e7f99c70664b0883f",
+      "bytes": 1336
+    },
+    {
+      "path": "ThirdParty/LVGL/src/misc/lv_bidi.c",
+      "sha256": "8d89132d7c5abb87d1243a423e0797498bc491669aeb4c3bbc295b2800e093e0",
+      "bytes": 22834
+    },
+    {
+      "path": "ThirdParty/LVGL/src/misc/lv_bidi.h",
+      "sha256": "c128be75cf39087136a65e6fc8ac64b0fc599e095460c47b8dc63d6fe25fb439",
+      "bytes": 4904
+    },
+    {
+      "path": "ThirdParty/LVGL/src/misc/lv_color.c",
+      "sha256": "0726a4e40774fb79bf7cf2dc7e89d56b7e38d0a8cf669c772da54fc5eb1be09b",
+      "bytes": 13496
+    },
+    {
+      "path": "ThirdParty/LVGL/src/misc/lv_color.h",
+      "sha256": "1ed43bb7ea0d04a16e5d8d6dac474d505f1a68211e73fd524d6cd5a52b6dadbb",
+      "bytes": 23370
+    },
+    {
+      "path": "ThirdParty/LVGL/src/misc/lv_fs.c",
+      "sha256": "d6df7c889ce372f8396b601eb919cf372973e1a508f71ddbd5d812c9f10caba9",
+      "bytes": 14032
+    },
+    {
+      "path": "ThirdParty/LVGL/src/misc/lv_fs.h",
+      "sha256": "5fcd0859267755d145699cebe409a01c15698bc1a23552d51705096a60e6d73a",
+      "bytes": 8348
+    },
+    {
+      "path": "ThirdParty/LVGL/src/misc/lv_gc.c",
+      "sha256": "61f35daaec0a2770c978e8dd35028f040693b569c6d3418b8cefa4a2716fa82d",
+      "bytes": 866
+    },
+    {
+      "path": "ThirdParty/LVGL/src/misc/lv_gc.h",
+      "sha256": "f1b5419a1fac85d533f44c85de7a87ed1bdcd5df4223f2d4c2f04dae6a6a8879",
+      "bytes": 3793
+    },
+    {
+      "path": "ThirdParty/LVGL/src/misc/lv_ll.c",
+      "sha256": "0b958b85b44e176075ebb164e22546a61003ef5f3587cea20face78a563b37fe",
+      "bytes": 11419
+    },
+    {
+      "path": "ThirdParty/LVGL/src/misc/lv_ll.h",
+      "sha256": "22465ed3ceb42a354278c576cc22162232ef93448efbf5f22542284b1e77d135",
+      "bytes": 4162
+    },
+    {
+      "path": "ThirdParty/LVGL/src/misc/lv_log.c",
+      "sha256": "e2ff38631c20cb63a05353d8e254bfc2ab273dd921c392f00cdaa7fb06935c5b",
+      "bytes": 3833
+    },
+    {
+      "path": "ThirdParty/LVGL/src/misc/lv_log.h",
+      "sha256": "db295695e48285757a18ce9ec8c96b84ec022a9e85ab9121f7fb1a19f2f836ae",
+      "bytes": 4437
+    },
+    {
+      "path": "ThirdParty/LVGL/src/misc/lv_lru.c",
+      "sha256": "abeca26f2878a913183b3b48b6af8d18f4837332da64418dc29c3d32188823cc",
+      "bytes": 9579
+    },
+    {
+      "path": "ThirdParty/LVGL/src/misc/lv_lru.h",
+      "sha256": "126ae1ce3c2784f948bc1126a1705bfac16e875cd9642d68a8039b8108b3d7fc",
+      "bytes": 1852
+    },
+    {
+      "path": "ThirdParty/LVGL/src/misc/lv_math.c",
+      "sha256": "a7917e7e669c11a0a0482b2394291681fe43402dfe20920be556be698d6c0e42",
+      "bytes": 8261
+    },
+    {
+      "path": "ThirdParty/LVGL/src/misc/lv_math.h",
+      "sha256": "23df536a2cacc2f68cb681c48457bf5c6ce5471bb4e015fd66d69296478555f3",
+      "bytes": 4117
+    },
+    {
+      "path": "ThirdParty/LVGL/src/misc/lv_mem.c",
+      "sha256": "3eff95af36d9b5001a89cabfb214813e44e064f99c10f27e77d3b8e9ccfcd2e1",
+      "bytes": 13917
+    },
+    {
+      "path": "ThirdParty/LVGL/src/misc/lv_mem.h",
+      "sha256": "a7cafa33eeb464145b371273347d653ebed15d9e5e3fcfeb8fbaafb33fdfef25",
+      "bytes": 5516
+    },
+    {
+      "path": "ThirdParty/LVGL/src/misc/lv_misc.mk",
+      "sha256": "e0243baba11ab40a1bbd4446751d469b8668a7018eae41a24ef00713c553906b",
+      "bytes": 574
+    },
+    {
+      "path": "ThirdParty/LVGL/src/misc/lv_printf.c",
+      "sha256": "9c282c81e9fcee59d90a3a7fee3381a08b251ca95f42d3c77e6f01612ffd8ad1",
+      "bytes": 30252
+    },
+    {
+      "path": "ThirdParty/LVGL/src/misc/lv_printf.h",
+      "sha256": "f712a50d4904b106e7262ffe8d384accf66e53784d6d1785ac60c1cee6dec24c",
+      "bytes": 3449
+    },
+    {
+      "path": "ThirdParty/LVGL/src/misc/lv_style.c",
+      "sha256": "4e5518a0462f972dd0f6f09a899373d74e7ebf7fc7139a0849dd1cb0928294e7",
+      "bytes": 18367
+    },
+    {
+      "path": "ThirdParty/LVGL/src/misc/lv_style.h",
+      "sha256": "4c37a3f571e3c81ea286cce029c056b18215a3a3d0736bfcee69b27792de529e",
+      "bytes": 21041
+    },
+    {
+      "path": "ThirdParty/LVGL/src/misc/lv_style_gen.c",
+      "sha256": "238bd08f530c6614ae7f63bf61a719b4edfeb8004ad8259da8a706f3e3f0dabe",
+      "bytes": 15973
+    },
+    {
+      "path": "ThirdParty/LVGL/src/misc/lv_style_gen.h",
+      "sha256": "34952ceecb9eee9928f664172062ed1af07d0308355fec7461836df44e677cfe",
+      "bytes": 16496
+    },
+    {
+      "path": "ThirdParty/LVGL/src/misc/lv_templ.c",
+      "sha256": "40d1b3dab81753f66ebca0b6d0b3065bc92d317c3c54e1809628d666dbeff767",
+      "bytes": 717
+    },
+    {
+      "path": "ThirdParty/LVGL/src/misc/lv_templ.h",
+      "sha256": "7cc6e2a787852952c13d4d42b1e9b3967bcac6c27341390a58cf470e868c30a4",
+      "bytes": 509
+    },
+    {
+      "path": "ThirdParty/LVGL/src/misc/lv_timer.c",
+      "sha256": "58834f79d741db58c6643f9699fca5339f544f8102e0dee3d13df2735fa25f57",
+      "bytes": 9593
+    },
+    {
+      "path": "ThirdParty/LVGL/src/misc/lv_timer.h",
+      "sha256": "8cbfd6daa0f14a517867dcab9296cebd7018d05c0e507a03d10e269e78ee92cb",
+      "bytes": 4540
+    },
+    {
+      "path": "ThirdParty/LVGL/src/misc/lv_tlsf.c",
+      "sha256": "4b72857304ac14686234d89c656b4eac5333094f327c618782c62f73dee4857e",
+      "bytes": 37893
+    },
+    {
+      "path": "ThirdParty/LVGL/src/misc/lv_tlsf.h",
+      "sha256": "e59c01b34c9d02ceb74c86b37239f8bf98d0ec62695f290513f0164502dc1202",
+      "bytes": 3676
+    },
+    {
+      "path": "ThirdParty/LVGL/src/misc/lv_txt.c",
+      "sha256": "54188ad584a8d3e6ebf00e256849b765696f40641ab3b071764435f903e2b4d5",
+      "bytes": 28629
+    },
+    {
+      "path": "ThirdParty/LVGL/src/misc/lv_txt.h",
+      "sha256": "367f1bc02e662c011a56b7d0dc524b98a37ec2badb0d44c01a02a8f86a05d295",
+      "bytes": 8992
+    },
+    {
+      "path": "ThirdParty/LVGL/src/misc/lv_txt_ap.c",
+      "sha256": "d43b6d8d47f5ad8240e87045ecc12317542eb4014259ccddd06463d19dd8b268",
+      "bytes": 10026
+    },
+    {
+      "path": "ThirdParty/LVGL/src/misc/lv_txt_ap.h",
+      "sha256": "2e90f30ddbaba0aa765b456873671044714590518fbfcce373ce672f4cdf147c",
+      "bytes": 933
+    },
+    {
+      "path": "ThirdParty/LVGL/src/misc/lv_types.h",
+      "sha256": "0fd14eb21df4be282371536348d559a1fc3d3586775fba807d9aa66798a96b20",
+      "bytes": 2260
+    },
+    {
+      "path": "ThirdParty/LVGL/src/misc/lv_utils.c",
+      "sha256": "bf0bcebe789d0fea9107705ea1a346329d676c8bb232c4161654e529dc03285a",
+      "bytes": 1879
+    },
+    {
+      "path": "ThirdParty/LVGL/src/misc/lv_utils.h",
+      "sha256": "92024a8c5825d28ff315bd23e8a7c3a28fafb229a869e28578756c0915a22b9b",
+      "bytes": 1360
+    },
+    {
+      "path": "ThirdParty/LVGL/src/widgets/lv_arc.c",
+      "sha256": "ccd0c7095d1d5aa147b1ad6b2f021300785f4f0cc63febe02809c17c939e4fcd",
+      "bytes": 28426
+    },
+    {
+      "path": "ThirdParty/LVGL/src/widgets/lv_arc.h",
+      "sha256": "6166951eef797629770d5a0bd8d0dcb9350f95fc145a279d73709cd9c9a9c343",
+      "bytes": 6784
+    },
+    {
+      "path": "ThirdParty/LVGL/src/widgets/lv_bar.c",
+      "sha256": "5a90a4d350d3f1cfcb52a7e61f61c71e7b879329d5f32d19391efa464f982c2f",
+      "bytes": 20347
+    },
+    {
+      "path": "ThirdParty/LVGL/src/widgets/lv_bar.h",
+      "sha256": "3297f04da3682d3d4577dbcb2ea1bca3b699542e76bbc73e1e1965faee730a05",
+      "bytes": 4011
+    },
+    {
+      "path": "ThirdParty/LVGL/src/widgets/lv_btn.c",
+      "sha256": "3d805612ef083f4733bf3fc9bc40afea6c10673c5ada10352c040173c26033f0",
+      "bytes": 1526
+    },
+    {
+      "path": "ThirdParty/LVGL/src/widgets/lv_btn.h",
+      "sha256": "b6a3563dd46ad6d8ba81bf2c00dccee7693dd18f0e62811e19bbff04f1566e9c",
+      "bytes": 909
+    },
+    {
+      "path": "ThirdParty/LVGL/src/widgets/lv_btnmatrix.c",
+      "sha256": "daf09ab15dc9687a35e67370199d83bbed56fcaff1372c7dedd3374d79c982a5",
+      "bytes": 38117
+    },
+    {
+      "path": "ThirdParty/LVGL/src/widgets/lv_btnmatrix.h",
+      "sha256": "35bfc233926eb7e02052d8ba63290981bdbd4c518de7cd65a87eaf5ebd906433",
+      "bytes": 8927
+    },
+    {
+      "path": "ThirdParty/LVGL/src/widgets/lv_canvas.c",
+      "sha256": "e2574e348c3667d1b542bfc291c360779aaeeb5f54771d64a48e7463dc93550d",
+      "bytes": 25025
+    },
+    {
+      "path": "ThirdParty/LVGL/src/widgets/lv_canvas.h",
+      "sha256": "108cb03178696b2a83b942db07bc4a25f743e26b45a1253134e52089d7032624",
+      "bytes": 9907
+    },
+    {
+      "path": "ThirdParty/LVGL/src/widgets/lv_checkbox.c",
+      "sha256": "81a4d8b76bdf616ed8e9804d157061f1042c38ac7679e8190c11e1e87307dbdd",
+      "bytes": 8509
+    },
+    {
+      "path": "ThirdParty/LVGL/src/widgets/lv_checkbox.h",
+      "sha256": "c3de9b4d21015225166b44d4afb1ecbb162ec0eb9145712d21460e6ec245fda5",
+      "bytes": 2144
+    },
+    {
+      "path": "ThirdParty/LVGL/src/widgets/lv_dropdown.c",
+      "sha256": "420d4dbc9a575568352168fddacf56b8d7c6fe2a9aad9e823fea8921d05168f5",
+      "bytes": 37339
+    },
+    {
+      "path": "ThirdParty/LVGL/src/widgets/lv_dropdown.h",
+      "sha256": "627f7d9d24b18190689145224c3f88e835cc26312f93bc5511e332b4c7a48bbe",
+      "bytes": 8318
+    },
+    {
+      "path": "ThirdParty/LVGL/src/widgets/lv_img.c",
+      "sha256": "d751dbcccf152f37641ba0c8bec4acb0ce4e42ae51d49ab723176b0b661c63e3",
+      "bytes": 22347
+    },
+    {
+      "path": "ThirdParty/LVGL/src/widgets/lv_img.h",
+      "sha256": "433d6306c794a887d20d6b417a747fb4e1b48d4725b7664903cdfef4c97a3a0d",
+      "bytes": 6880
+    },
+    {
+      "path": "ThirdParty/LVGL/src/widgets/lv_label.c",
+      "sha256": "4c20b087af77eafd1c05015d15682c75cbc4d9f087eafe1cc3585c28e953c76e",
+      "bytes": 43463
+    },
+    {
+      "path": "ThirdParty/LVGL/src/widgets/lv_label.h",
+      "sha256": "d1b9f7de0aab644a9094ef3ee79b337c4d5a1c1955cf34bdfa48e36368d07771",
+      "bytes": 8431
+    },
+    {
+      "path": "ThirdParty/LVGL/src/widgets/lv_line.c",
+      "sha256": "6ddf85a82dbbbdf972d906aa030b4e4ba6975166c756cb267cf00205e822e4c9",
+      "bytes": 5229
+    },
+    {
+      "path": "ThirdParty/LVGL/src/widgets/lv_line.h",
+      "sha256": "3fc369690b2427aa322641827316d430e6e8518ac19a24a1bb3d4f184ea5c593",
+      "bytes": 2274
+    },
+    {
+      "path": "ThirdParty/LVGL/src/widgets/lv_objx_templ.c",
+      "sha256": "5fa7e5a2f45ea7234a2307110cd7a556e64231dce953326895e8256adc32f719",
+      "bytes": 3300
+    },
+    {
+      "path": "ThirdParty/LVGL/src/widgets/lv_objx_templ.h",
+      "sha256": "11bf2ea2a0d45890eb19efb6d88704454b2c7d8d8219e56e491dabdad1883354",
+      "bytes": 1539
+    },
+    {
+      "path": "ThirdParty/LVGL/src/widgets/lv_roller.c",
+      "sha256": "434bf3b231c234a83032cb9ee1f37fc178b8ba923a5512e9c394799f343c2742",
+      "bytes": 28142
+    },
+    {
+      "path": "ThirdParty/LVGL/src/widgets/lv_roller.h",
+      "sha256": "de2d909381bdccdf36c19bfb6751683e038c7500afd01e5bd074c53f25400b06",
+      "bytes": 3589
+    },
+    {
+      "path": "ThirdParty/LVGL/src/widgets/lv_slider.c",
+      "sha256": "715ffe14f71800b5413b44d987b2bebbffd41bce7bba8d7dd114512b63860cdd",
+      "bytes": 17584
+    },
+    {
+      "path": "ThirdParty/LVGL/src/widgets/lv_slider.h",
+      "sha256": "3a53be57428dd579f7442f4b64c333d508f3a38bbe0cdc9496c35ca11820fd98",
+      "bytes": 5112
+    },
+    {
+      "path": "ThirdParty/LVGL/src/widgets/lv_switch.c",
+      "sha256": "cd65c2709aaeab4bbf205efe6ecab02cdea07b230dd9d580776c6c8081f8c8e1",
+      "bytes": 8747
+    },
+    {
+      "path": "ThirdParty/LVGL/src/widgets/lv_switch.h",
+      "sha256": "e22ce149f0134f1320d1b5c6ff56ddeb9d36fd403b9555b4ba22586535ff03a3",
+      "bytes": 1044
+    },
+    {
+      "path": "ThirdParty/LVGL/src/widgets/lv_table.c",
+      "sha256": "f66b924c4ac5e1355657a5d0e50c1e698930605bfce0549ccc82fc6a6a8225b9",
+      "bytes": 34789
+    },
+    {
+      "path": "ThirdParty/LVGL/src/widgets/lv_table.h",
+      "sha256": "947029ae2ca59e09685f4b98b13a82350ba58a0d7f2c591215b45bc393ceb8dc",
+      "bytes": 6188
+    },
+    {
+      "path": "ThirdParty/LVGL/src/widgets/lv_textarea.c",
+      "sha256": "f7a22e88e3d4b2154493277423f8c223039889677923541b930b04235af22972",
+      "bytes": 41737
+    },
+    {
+      "path": "ThirdParty/LVGL/src/widgets/lv_textarea.h",
+      "sha256": "03b4cb7ee8afffadf2428c80939a14dae834ccaa80d5d8bb641d456220962b94",
+      "bytes": 11397
+    },
+    {
+      "path": "ThirdParty/LVGL/src/widgets/lv_widgets.mk",
+      "sha256": "fa85ec38fbaf3211726c150ddcc0f997781fe555f16209a0f4a66a2736365af5",
+      "bytes": 479
+    }
+  ]
+}

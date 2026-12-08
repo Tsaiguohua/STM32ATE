@@ -1,0 +1,42 @@
+{
+  "publication_date": "2026-12-08",
+  "files": [
+    {
+      "file": "host_a-v0.12.2-RLIST-C64.bin",
+      "bytes": 356668,
+      "sha256": "2685a67b862578d51ca35192e0ae143515c7ad69bce188e5da003da9214b5a5c",
+      "status": "SOFTWARE_VERIFIED_BOARD_LIST_PENDING"
+    },
+    {
+      "file": "host_a-v0.12.2-RLIST-C64.hex",
+      "bytes": 1003268,
+      "sha256": "a3a1f10dbf62bddf44defb293aa06007a871949705a63765371c1aaae468a36a",
+      "status": "SOFTWARE_VERIFIED_BOARD_LIST_PENDING"
+    },
+    {
+      "file": "host_a-v0.12.1-RSAVE-C64.bin",
+      "bytes": 352548,
+      "sha256": "f4d404c4eebc6c3318ae0ea9e4f111636da44e90158f47fe339c0cf5101a2db5",
+      "status": "HISTORICAL_BOARD_FLOW_VERIFIED"
+    },
+    {
+      "file": "host_a-v0.12.1-RSAVE-C64.hex",
+      "bytes": 991687,
+      "sha256": "d901895e0f3694fe052151bf61ab5afa5e2a1de38fdbbdd0b1630ae97a7d19c4",
+      "status": "HISTORICAL_BOARD_FLOW_VERIFIED"
+    },
+    {
+      "file": "target_b-v0.6.0.bin",
+      "bytes": 21692,
+      "sha256": "284efc3a171c5ae8e33c3248ba4f2d245fac3bacb9d75d1fbf7595c4c564c112",
+      "status": "FIXED_REFERENCE"
+    },
+    {
+      "file": "target_b-v0.6.0.hex",
+      "bytes": 61063,
+      "sha256": "bfa8ff17ffe06733de7179884f2300567e5c1923e9d33eaca1a22ea40d4f1105",
+      "status": "FIXED_REFERENCE"
+    }
+  ],
+  "note": "A uses original fixture identity constraints. See BUILD.md before using different boards."
+}

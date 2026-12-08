@@ -1,0 +1,13 @@
+* text=auto
+*.md text eol=lf
+*.yml text eol=lf
+*.py text eol=lf
+# Preserve the verified production sources, golden fixtures and upstream notices.
+/Core/** -text
+/App/** -text
+/BSP/** -text
+/Components/** -text
+/Drivers/** -text
+/ThirdParty/** -text
+/firmware/** -text
+/tests/fixtures/** -text

@@ -1,0 +1,9 @@
+#ifndef APP_GUIDE_CONST64_PROFILE_H
+#define APP_GUIDE_CONST64_PROFILE_H
+#if !defined(ATE_GUIDE_CONST64_CONTROL) || ATE_GUIDE_CONST64_CONTROL != 1
+#error "GUIDE CONST64 requires its isolated control target."
+#endif
+#include "app_status_const64_profile.h"
+#define APP_GUIDE_CONST64_VERSION ATE_FIRMWARE_VERSION "-GUIDE-C64"
+#define APP_GUIDE_CONST64_LABEL ATE_FIRMWARE_VERSION " GUIDE"
+#endif

@@ -1,0 +1,9 @@
+#ifndef APP_BIG_HELP_CONST64_PROFILE_H
+#define APP_BIG_HELP_CONST64_PROFILE_H
+#if !defined(ATE_BIG_HELP_CONST64_CONTROL) || ATE_BIG_HELP_CONST64_CONTROL != 1
+#error "BIG HELP CONST64 requires its isolated control target."
+#endif
+#include "app_guide_const64_profile.h"
+#define APP_BIG_HELP_CONST64_VERSION ATE_FIRMWARE_VERSION "-HELP-C64"
+#define APP_BIG_HELP_CONST64_LABEL "ATE " ATE_FIRMWARE_VERSION " HELP"
+#endif

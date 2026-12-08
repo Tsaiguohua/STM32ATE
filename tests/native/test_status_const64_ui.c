@@ -1,0 +1,233 @@
+#include "app_panel.h"
+#include "app_host_runtime.h"
+#include "bsp_panel.h"
+#include "bsp_touch.h"
+#include "lvgl.h"
+#include "ate_config.h"
+#include "app_status_const64_profile.h"
+#include <assert.h>
+#include <stdarg.h>
+#include <stdio.h>
+#include <string.h>
+#include <stdlib.h>
+static JobGuard job;
+static uint8_t hint_source;
+static char hint_stage[APP_UI_STAGE_BYTES];
+static uint32_t tick,submits,flushes,waiting,started;
+static uint32_t failure_logs,open_logs,cancel_logs,start_logs;
+static uint32_t touch_inits,pattern_calls;
+static BspTouchPoint input_point;
+static uint16_t framebuffer[240*280];
+static const char *mode;
+uint32_t HAL_GetTick(void) {return tick;}
+void HAL_Delay(uint32_t ms) {tick+=ms;}
+void App_RuntimeUiYield(uint32_t ms) {tick+=ms;assert(tick<250000U);}
+void App_RuntimeSnapshot(JobGuard *out) {*out=job;}
+void App_RuntimeUiSnapshot(AppUiFeedback *out) {out->job=job;out->source=hint_source;memcpy(out->stage,hint_stage,sizeof(hint_stage));}
+uint8_t App_RuntimeSubmit(uint8_t c) {assert(c=='v' || c=='t' || c=='f');if (!strcmp(mode,"submit_fail") && c=='f') {return 0U;}if (!JobGuard_Request(&job,c,tick)) {return 0U;}++submits;return 1U;}
+HAL_StatusTypeDef BSP_UartPrintf(const char *format,...)
+{
+    if (strstr(format,"PANEL FLUSH_")) {++failure_logs;}
+    if (strstr(format,"CONFIRM_OPEN")) {++open_logs;}
+    if (strstr(format,"TF CANCEL")) {++cancel_logs;}
+    if (strstr(format,"TF START confirmed")) {++start_logs;if (!strcmp(mode,"start_log_fail")) {return HAL_ERROR;}}
+    return HAL_OK;
+}
+uint32_t BSP_PanelFaultCode(void) {return 77U;}
+uint32_t BSP_PanelSpiClockHz(void) {return 1312500U;}
+HAL_StatusTypeDef BSP_PanelInit(void) {return !strcmp(mode,"init_fail") || !strcmp(mode,"static_init_fail") ? HAL_ERROR : HAL_OK;}
+uint8_t BSP_TouchInit(uint8_t *id) {++touch_inits;*id=0xB5U;return strcmp(mode,"touch_missing")!=0;}
+HAL_StatusTypeDef BSP_PanelColorTest(uint32_t *rows)
+{
+    uint32_t x,y;assert(!waiting);++pattern_calls;*rows=280U;
+    for (y=0U;y<280U;++y) {for (x=0U;x<240U;++x) {framebuffer[y*240U+x]=x<80U ? 0xF800U : (x<160U ? 0x07E0U : 0x001FU);}}
+    if (!strcmp(mode,"static_fail")) {*rows=3U;return HAL_TIMEOUT;}return HAL_OK;
+}
+uint8_t BSP_TouchRead(BspTouchPoint *point) {*point=input_point;return 1U;}
+HAL_StatusTypeDef BSP_PanelFlush(uint16_t x1,uint16_t y1,uint16_t x2,uint16_t y2,const uint16_t *pixels)
+{
+    uint32_t x,y,n=0U;assert(!waiting);assert(x1<=x2 && y1<=y2 && x2<240 && y2<280);
+    assert((x2-x1+1U)*(y2-y1+1U)<=240U*10U);
+    if (!strcmp(mode,"flush_fail")) {return HAL_ERROR;}
+    for (y=y1;y<=y2;++y) {for (x=x1;x<=x2;++x) {uint16_t v=pixels[n++];framebuffer[y*240U+x]=(uint16_t)((v<<8U)|(v>>8U));}}
+    ++flushes;waiting=1U;started=tick;return HAL_OK;
+}
+int BSP_PanelPoll(void)
+{
+    if (!waiting) {return 1;}
+    if (!strcmp(mode,"dma_error")) {waiting=0U;return -1;}
+    if (!strcmp(mode,"dma_timeout")) {if (tick-started<200U) {return 0;}waiting=0U;return -1;}
+    if (tick-started<2U) {return 0;}waiting=0U;return 1;
+}
+static void step(void) {uint32_t n;for (n=0U;n<15U;++n) {tick+=40U;App_PanelPoll();}}
+static void click(uint32_t index)
+{
+    extern void App_PanelTestAction(uint32_t code);
+    lv_obj_t *object=App_PanelTestObject(index);
+    if (object) {lv_event_send(object,LV_EVENT_CLICKED,NULL);}
+    else
+    {
+        /* Native-only hook exercises the actual callback's unavailable-code gate. */
+        App_PanelTestAction(index);
+    }
+}
+static void tap(uint16_t x,uint16_t y)
+{input_point.x=x;input_point.y=y;input_point.pressed=1U;step();input_point.pressed=0U;step();}
+static void image(const char *folder,const char *name)
+{
+    char path[1024];uint32_t n;FILE *file;
+    snprintf(path,sizeof(path),"%s/%s.ppm",folder,name);file=fopen(path,"wb");assert(file);
+    fprintf(file,"P6\n240 280\n255\n");
+    for (n=0U;n<240U*280U;++n) {uint16_t v=framebuffer[n];uint8_t rgb[3]={(uint8_t)(((v>>11U)&31U)*255U/31U),(uint8_t)(((v>>5U)&63U)*255U/63U),(uint8_t)((v&31U)*255U/31U)};fwrite(rgb,1,3,file);}
+    fclose(file);
+}
+static uint8_t modal_visible(void) {return !lv_obj_has_flag(App_PanelTestObject(6U),LV_OBJ_FLAG_HIDDEN);}
+static void tap_object(uint32_t index)
+{lv_area_t a;lv_obj_get_coords(App_PanelTestObject(index),&a);tap((uint16_t)((a.x1+a.x2)/2),(uint16_t)((a.y1+a.y2)/2));}
+static void no_other_actions(void)
+{assert(!App_PanelTestObject(3U) && !App_PanelTestObject(8U) && !App_PanelTestObject(9U) && !App_PanelTestObject(10U));}
+static void finish(uint8_t command,const char *result,uint32_t flags)
+{assert(JobGuard_Start(&job,command,1U,tick));JobGuard_Progress(&job,"COMPLETE",21692U,21692U);JobGuard_Finish(&job,result,flags,tick);step();}
+static void drain(void) {uint32_t n=0U;while (waiting) {assert(++n<100U);tick+=3U;App_PanelPoll();}}
+int main(int argc,char **argv)
+{
+    lv_area_t a;uint32_t n,before_id;
+    assert(argc==3);mode=argv[1];JobGuard_Init(&job);App_PanelStart();assert(!submits);
+    if (!strcmp(mode,"init_fail")) {assert(!App_PanelReady());puts("UI deploy init failure fallback PASS (model)");return 0;}
+    step();
+    if (!strcmp(mode,"dma_timeout") || !strcmp(mode,"dma_error") || !strcmp(mode,"flush_fail"))
+    {assert(!App_PanelReady() && !waiting && !submits && failure_logs==1U);puts("UI deploy flush failure disables actions and releases wait PASS (model)");return 0;}
+    assert(App_PanelReady() && flushes>=28U);no_other_actions();assert(!modal_visible());
+    lv_obj_get_coords(App_PanelTestObject(1U),&a);assert(a.x1==12 && a.y1==132 && a.x2==227 && a.y2==171);
+    lv_obj_get_coords(App_PanelTestObject(7U),&a);assert(a.x1==12 && a.y1==176 && a.x2==227 && a.y2==215);
+    lv_obj_get_coords(App_PanelTestObject(2U),&a);assert(a.x1==12 && a.y1==220 && a.x2==227 && a.y2==259);
+    if (!strcmp(mode,"touch_missing"))
+    {tap_object(1U);tap_object(7U);tap_object(2U);click(2U);click(4U);assert(!submits && !modal_visible());puts("UI deploy missing touch blocks all actions PASS");return 0;}
+    assert(App_PanelTouchReady());
+    if (!strcmp(mode,"submit_fail") || !strcmp(mode,"start_log_fail"))
+    {
+        tap_object(2U);assert(modal_visible());tap_object(4U);assert(!modal_visible() && !submits && !job.id);
+        click(4U);assert(!submits && start_logs==1U);
+        puts("UI deploy START log/API failure leaves no submitted job and consumes confirmation PASS");return 0;
+    }
+    if (!strcmp(mode,"confirm_guards"))
+    {
+        click(4U);assert(!submits);tap_object(2U);click(1U);click(7U);assert(!submits && modal_visible());
+        tap_object(5U);click(4U);assert(!submits && !job.id && !modal_visible());
+        tap_object(2U);assert(JobGuard_Start(&job,'v',0U,tick));click(4U);assert(!submits && !modal_visible());JobGuard_Finish(&job,"PASS",0U,tick);step();
+        tap_object(2U);assert(JobGuard_Start(&job,'t',0U,tick));JobGuard_Finish(&job,"PASS",0U,tick);click(4U);assert(!submits && !modal_visible());step();
+        tap_object(2U);job.blocks=JOB_BLOCK_FILE;click(4U);assert(!submits && !modal_visible());job.blocks=0U;step();
+        tap_object(2U);tap_object(4U);click(4U);assert(submits==1U && job.command=='f' && start_logs==1U);
+        puts("UI deploy hidden/repeated/stale/busy/blocked START and background read callbacks guarded PASS");return 0;
+    }
+    if (!strcmp(mode,"stale_poll"))
+    {
+        tap_object(2U);assert(modal_visible());assert(JobGuard_Start(&job,'v',0U,tick));step();assert(!modal_visible());
+        JobGuard_Finish(&job,"PASS",0U,tick);step();click(4U);assert(!submits);
+        puts("UI deploy external UART job invalidates open confirmation in render path PASS");return 0;
+    }
+    if (!strcmp(mode,"reinit"))
+    {
+        tap_object(2U);assert(modal_visible());drain();App_PanelStart();step();assert(!modal_visible());click(4U);assert(!submits);
+        tap_object(2U);tap_object(4U);assert(submits==1U && job.command=='f');
+        puts("UI deploy h reinitialization cancels stale confirmation PASS");return 0;
+    }
+    if (!strcmp(mode,"jobid_wrap"))
+    {
+        job.id=0xFFFFFFFFU;tap_object(2U);assert(JobGuard_Start(&job,'v',0U,tick));assert(job.id==0U);JobGuard_Finish(&job,"PASS",0U,tick);
+        click(4U);assert(!submits && !modal_visible());step();tap_object(2U);tap_object(4U);assert(submits==1U && job.id==1U);
+        puts("UI deploy confirmation expires when job id crosses zero PASS");return 0;
+    }
+    if (!strcmp(mode,"pending") || !strcmp(mode,"pending_notice"))
+    {
+        uint32_t flags[]={JOB_BLOCK_DEPLOY,JOB_BLOCK_DEPLOY|JOB_BLOCK_FILE,JOB_BLOCK_DEPLOY|JOB_BLOCK_LEGACY,JOB_BLOCK_FILE,JOB_BLOCK_LEGACY};
+        for (n=0U;n<5U;++n)
+        {
+            job.blocks=flags[n];step();click(1U);click(7U);click(2U);click(4U);tap_object(2U);
+            assert(!submits && !modal_visible() && lv_obj_has_state(App_PanelTestObject(2U),LV_STATE_DISABLED));
+            assert(!strcmp(lv_label_get_text(App_PanelTestObject(11U)),n==0U ? "Recovery pending: UART q" : "Blocked / check UART"));
+        }
+        puts("UI deploy pending disables reads/deploy, refuses START and preserves UART-q-only recovery PASS");return 0;
+    }
+    if (!strcmp(mode,"hidden_actions"))
+    {
+        uint32_t codes[]={0U,3U,6U,8U,9U,10U,0xFFFFFFFFU};
+        extern void App_PanelTestAction(uint32_t code);
+        for (n=0U;n<sizeof(codes)/sizeof(codes[0]);++n) {App_PanelTestAction(codes[n]);}
+        click(4U);assert(!submits && !modal_visible());no_other_actions();
+        puts("UI deploy unsupported write/navigation/recovery actions absent and refused PASS");return 0;
+    }
+    if (!strcmp(mode,"modal_cycles"))
+    {
+        lv_mem_monitor_t before,after;uint32_t expected=0U;
+        tap_object(2U);tap_object(5U);lv_mem_monitor(&before);
+        for (n=0U;n<40U;++n)
+        {
+            before_id=job.id;tap_object(2U);assert(modal_visible() && submits==expected);
+            if (!(n&1U)) {tap_object(5U);assert(job.id==before_id);}
+            else {tap_object(4U);++expected;assert(submits==expected && job.command=='f');finish('f',"PASS",0U);}
+            assert(!modal_visible() && lv_mem_test()==LV_RES_OK);
+        }
+        lv_mem_monitor(&after);assert(after.free_size+256U>=before.free_size);
+        printf("UI deploy 40 modal cycles (20 cancels/20 simulated jobs): heap free %lu -> %lu, integrity PASS; no hardware.\n",(unsigned long)before.free_size,(unsigned long)after.free_size);return 0;
+    }
+    if (!strcmp(mode,"deploy_recovery"))
+    {
+        tap_object(2U);tap_object(4U);assert(submits==1U && job.command=='f');assert(JobGuard_Start(&job,'f',1U,tick));JobGuard_Progress(&job,"PROGRAM",4096U,21692U);step();image(argv[2],"program");
+        JobGuard_Finish(&job,"RECOVERY_REQUIRED",JOB_BLOCK_DEPLOY,tick);step();image(argv[2],"recovery_pending");
+        click(2U);click(4U);assert(submits==1U && !modal_visible());
+        assert(JobGuard_Start(&job,'q',0U,tick));JobGuard_Progress(&job,"RECOVER_VERIFY",32768U,32768U);step();image(argv[2],"recover_progress");
+        JobGuard_Finish(&job,"PASS",0U,tick);step();tap_object(1U);assert(submits==2U && job.command=='v');
+        puts("UI deploy pending/read/deploy interlock and UART recovery display/read reuse PASS");return 0;
+    }
+    if (!strcmp(mode,"results"))
+    {
+        struct Scenario {uint8_t command,source;const char *stage,*result,*title;uint32_t blocks;} cases[]={
+            {'t','T',"CARD_INIT","TEST_FAIL","TF INIT FAILED",0U},
+            {'f','T',"CARD_INIT","TEST_FAIL","TF INIT FAILED",0U},
+            {'f','T',"OPEN","TEST_FAIL","TF FILE ERROR",0U},
+            {'f','T',"LENGTH","TEST_FAIL","TF IMAGE INVALID",0U},
+            {'f','T',"CHECK_IMAGE","TEST_FAIL","TF IMAGE INVALID",0U},
+            {'t','T',"MOUNT","TEST_FAIL","TF READ FAILED",0U},
+            {'t','T',"FS_TYPE","TEST_FAIL","TF READ FAILED",0U},
+            {'t','T',"READ","TEST_FAIL","TF READ FAILED",0U},
+            {'t','T',"CLOSE","TEST_FAIL","TF READ FAILED",0U},
+            {'f','D',"PROFILE","TEST_FAIL","B DEPLOY FAILED",0U},
+            {'v','V',"CONNECT_PROFILE","TEST_FAIL","B VERIFY FAILED",0U},
+            {'f','T',"COMPLETE","LOG_FAIL","LOG ERROR",0U},
+            {'f','D',"COMPLETE","LOG_FAIL","LOG ERROR",0U},
+            {'f','D',"PROGRAM","RECOVERY_REQUIRED","KEEP POWER",JOB_BLOCK_DEPLOY},
+            {'f','D',"PROGRAM","PASS","BLOCKED",JOB_BLOCK_DEPLOY|JOB_BLOCK_FILE},
+            {'q','D',"RESTORED","RECOVERED","STATE RESTORED",0U},
+            {'q','D',"COMPLETE","PASS","B RECOVERY OK",0U},
+            {'f','D',"COMPLETE","PASS","B DEPLOY OK",0U},
+            {'t','T',"COMPLETE","PASS","TF FILE OK",0U},
+            {'v','V',"COMPLETE","PASS","B IMAGE OK",0U},
+            {'f',0U,"","NOT_STARTED","NOT STARTED",0U},
+            {'f','D',"NEIGHBOUR_BACKUP_TOO_LONG","TEST_FAIL","B DEPLOY FAILED",0U}};
+        char name[32];
+        for (n=0U;n<sizeof(cases)/sizeof(cases[0]);++n)
+        {
+            struct Scenario *c=&cases[n];JobGuard_Init(&job);if (c->command=='q') {job.blocks=JOB_BLOCK_DEPLOY;}
+            assert(JobGuard_Start(&job,c->command,0U,tick));
+            JobGuard_Progress(&job,c->stage,!strcmp(c->result,"PASS") ? 21692U : 0U,21692U);hint_source=c->source;snprintf(hint_stage,sizeof(hint_stage),"%s",c->stage);
+            JobGuard_Finish(&job,c->result,c->blocks,tick);step();
+            assert(strstr(lv_label_get_text(App_PanelTestObject(13U)),c->title));
+            lv_obj_get_coords(App_PanelTestObject(13U),&a);assert(a.y2<82);
+            lv_obj_get_coords(App_PanelTestObject(12U),&a);assert(a.y2<132);
+            assert(lv_mem_test()==LV_RES_OK && !submits);
+            snprintf(name,sizeof(name),"result_%02lu",(unsigned long)n);image(argv[2],name);
+        }
+        puts("22 real LVGL result layouts, source separation, pending precedence, recovered-not-deployed and long-stage bounds PASS");return 0;
+    }
+    image(argv[2],"ready");tap_object(2U);assert(modal_visible() && !submits && !job.id);image(argv[2],"confirm");
+    tap_object(5U);assert(!modal_visible() && !submits && !job.id && cancel_logs==1U);image(argv[2],"cancelled");
+    tap_object(1U);assert(submits==1U && job.command=='v');finish('v',"PASS",0U);
+    tap_object(7U);assert(submits==2U && job.command=='t');finish('t',"PASS",0U);
+    tap_object(2U);tap_object(4U);assert(submits==3U && job.command=='f' && !modal_visible());click(4U);click(4U);click(2U);click(1U);click(7U);assert(submits==3U);
+    assert(JobGuard_Start(&job,'f',1U,tick));JobGuard_Progress(&job,"PROGRAM",4096U,21692U);step();image(argv[2],"program");
+    tap_object(1U);tap_object(7U);tap_object(2U);assert(submits==3U);
+    JobGuard_Progress(&job,"BOOT_OK",1U,1U);JobGuard_Finish(&job,"PASS",0U,tick);step();image(argv[2],"result");
+    tap_object(1U);assert(submits==4U && job.command=='v');finish('v',"PASS",0U);assert(job.id==4U && !job.blocks && !strcmp(job.result,"PASS"));
+    puts("Actual LVGL UI deploy: 3x216x40 pointer buttons, cancel unchanged id, confirm single f, duplicate/busy exclusion, progress/PASS and post-read PASS; model only.");return 0;
+}

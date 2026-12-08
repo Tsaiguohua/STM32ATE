@@ -1,0 +1,19 @@
+; 固定B镜像专用：应用限前32KB，扇区2预留；2001FC00~FEFF供A的Flash算法，原SWD区不动。
+; B专用：预留顶部256字节；此区域仅由app_swd_target显式初始化。
+LR_IROM1 0x08000000 0x00008000
+{
+    ER_IROM1 0x08000000 0x00008000
+    {
+        *.o (RESET, +First)
+        *(InRoot$$Sections)
+        .ANY (+RO)
+    }
+    RW_SWD_TEST 0x2001FF00 UNINIT 0x00000100
+    {
+        app_swd_target.o (ATE_SWD_RAM)
+    }
+    RW_IRAM1 0x20000000 0x0001FC00
+    {
+        .ANY (+RW +ZI)
+    }
+}

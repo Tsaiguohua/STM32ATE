@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-08",
+  "builds": [
+    {
+      "target": "REPORT_LIST_CONST64",
+      "errors": 0,
+      "warnings": 18,
+      "bin_matches_original": true,
+      "bin_sha256": "2685a67b862578d51ca35192e0ae143515c7ad69bce188e5da003da9214b5a5c"
+    },
+    {
+      "target": "REPORT_SAVE_UI_CONST64",
+      "errors": 0,
+      "warnings": 18,
+      "bin_matches_original": true,
+      "bin_sha256": "f4d404c4eebc6c3318ae0ea9e4f111636da44e90158f47fe339c0cf5101a2db5"
+    },
+    {
+      "target": "TARGET_B",
+      "errors": 0,
+      "warnings": 0,
+      "bin_matches_original": true,
+      "bin_sha256": "284efc3a171c5ae8e33c3248ba4f2d245fac3bacb9d75d1fbf7595c4c564c112"
+    }
+  ],
+  "native_models": {
+    "board_tested": false,
+    "suites": [
+      {
+        "suite": "entry",
+        "cases": 31
+      },
+      {
+        "suite": "runtime",
+        "cases": 48
+      },
+      {
+        "suite": "new-dispatch-and-guards",
+        "cases": 9
+      },
+      {
+        "suite": "writer-reader-runtime-FatFs",
+        "cases": 16
+      },
+      {
+        "suite": "list-selected-runtime-FatFs",
+        "cases": 15
+      },
+      {
+        "suite": "real-LVGL",
+        "cases": 100
+      }
+    ]
+  },
+  "production_source_files_preserved": 705,
+  "latest_active_units": 239,
+  "software_only": true,
+  "no_new_board_test": true,
+  "historical_latest_board_case": 132,
+  "latest_feature_board_pending": 133
+}
